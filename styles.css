@@ -3515,12 +3515,12 @@ dialog.app-dialog::backdrop {
   text-align: center;
 }
 
-.hihi-laterano-link {
+.hihi-laterani-link {
   color: var(--theme-accent);
   font-weight: 700;
   text-decoration: none;
 }
-.hihi-laterano-link:hover {
+.hihi-laterani-link:hover {
   text-decoration: underline;
 }
 
