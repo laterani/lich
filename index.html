@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="capuchin" data-text-scale="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('capuchin-color-scheme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+      const savedScale = localStorage.getItem('capuchin-text-scale');
+      if (savedScale === 'normal' || savedScale === 'large' || savedScale === 'xlarge') {
+        document.documentElement.dataset.textScale = savedScale;
+      }
+    } catch {}
+  </script>
+  <title>Lịch Phụng Vụ &amp; Dòng Capuchin Việt Nam 2027 — Pace e Bene</title>
+  <meta name="description" content="Lịch Phụng Vụ Công Giáo và Lịch Dòng Anh Em Hèn Mọn Capuchin Việt Nam năm 2027: xem từng tờ hàng ngày hoặc theo tháng trên mọi thiết bị, giao diện đổi mới mỗi ngày theo linh đạo Capuchin, Phanxicô và Laudato Si'.">
+  <meta name="theme-color" content="#7a2f00">
+  <link rel="icon" type="image/png" href="assets/logos/icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="assets/logos/icon-192.png?v=2">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainStage">Chuyển đến nội dung lịch</a>
+
+  <!-- Top Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <button type="button" class="brand-btn" id="brandHomeBtn" aria-label="Về tờ lịch hôm nay">
+        <img
+          src="assets/logos/logo-capuchin-vn.png?v=2"
+          alt="Logo Dòng Capuchin Việt Nam"
+          class="brand-logo"
+          width="42"
+          height="42"
+          decoding="async"
+        >
+        <div class="brand-text">
+          <span class="brand-title">Lịch Capuchin VN <span class="brand-year">2027</span></span>
+          <span class="brand-sub">Dòng Anh Em Hèn Mọn Capuchin • <em>Pace e Bene</em></span>
+        </div>
+      </button>
+
+      <!-- Desktop primary navigation -->
+      <nav class="primary-nav" aria-label="Chế độ xem chính">
+        <button type="button" class="nav-tab is-active" data-view="daily" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8 3v4M16 3v4M4 10h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="15.5" r="2" fill="currentColor"/></svg>
+          <span>Tờ lịch ngày</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="loichua">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16.5H6.5A2.5 2.5 0 0 0 4 22V5.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M9 8h7M9 11.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Lời Chúa</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="monthly">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8 3v3.5M16 3v3.5M3.5 9.5h17M9 9.5v11M15 9.5v11M3.5 15h17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Lịch tháng</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="about">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v17M7.5 7.5h9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.5 3"/></svg>
+          <span>Dòng Capuchin</span>
+        </button>
+      </nav>
+
+      <!-- Header Utility Actions -->
+      <div class="header-actions">
+        <a class="icon-btn rosa-link-btn" href="https://laterani.github.io/rosa/" target="_blank" rel="noopener noreferrer" aria-label="Mở trang Lần Hạt Mân Côi (Laterano Rosary)" title="Lần Hạt Mân Côi — Laterano Daily Holy Rosary">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-dasharray="1.5 2.7" stroke-linecap="round"/><path d="M12 14.5v6.5M9.5 18.2h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          <span class="btn-label">Lần Hạt</span>
+        </a>
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Tìm kiếm ngày lễ, bài đọc, kỷ niệm Dòng" title="Tìm kiếm (/)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.8" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16.2 16.2 4.2 4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="btn-label">Tìm lễ</span>
+        </button>
+        <button type="button" class="icon-btn notify-header-btn" id="openNotifyBtn" aria-label="Thông báo đẩy ngày lễ Dòng Capuchin" title="Thông báo đẩy ngày lễ Capuchin">
+          <span class="notify-bell-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 8.5-3 8.5h18s-3-1.5-3-8.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 20a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            <span class="notify-live-dot" id="headerNotifyDot" hidden></span>
+          </span>
+          <span class="btn-label">Nhắc lễ</span>
+        </button>
+        <button type="button" class="icon-btn theme-trigger" id="openThemeBtn" aria-label="Chủ đề hàng ngày và cài đặt hiển thị" title="Chủ đề &amp; Giao diện">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span class="btn-label" id="headerThemeTag">Capuchin</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Interactive Stage -->
+  <main id="mainStage" class="app-main">
+    <div id="calendarStage" class="calendar-stage" aria-live="polite">
+      <!-- Dynamic view renders here -->
+      <div class="loading-shell">
+        <div class="loading-spinner" aria-hidden="true"></div>
+        <p>Đang mở Lịch Capuchin Việt Nam 2027...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer (Visible on Desktop & Mobile) -->
+  <footer class="app-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logos/logo-medan.png" alt="Logo Tỉnh dòng Capuchin Medan" class="footer-medan" width="44" height="44" loading="lazy" decoding="async">
+        <div>
+          <p class="footer-org">Dòng Anh Em Hèn Mọn Capuchin - Việt Nam • Tỉnh dòng Medan - Indonesia</p>
+          <p class="footer-addr">26a, đường số 9, khu phố 36, phường Hiệp Bình, TP. Hồ Chí Minh • ĐT: <a href="tel:0394141253">039.4141.253</a></p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://laterani.github.io/rosa/" target="_blank" rel="noopener noreferrer">📿 Lần Hạt Mân Côi</a>
+        <span aria-hidden="true">•</span>
+        <a href="https://facebook.com/ofmcapuchinvn" target="_blank" rel="noopener noreferrer">Fanpage</a>
+        <span aria-hidden="true">•</span>
+        <a href="https://facebook.com/groups/capuchinvn" target="_blank" rel="noopener noreferrer">Group</a>
+        <span aria-hidden="true">•</span>
+        <a href="mailto:ofmcapuchin.vn@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="hihi-site-footer-wrap">
+      <div class="hihi-site-footer">
+        <span>&copy; 2025 <a class="hihi-laterano-link" href="https://laterani.github.io/" target="_blank" rel="noopener noreferrer">Laterano Study</a>. Được phát triển với</span>
+        <span class="hihi-heart-icon" aria-label="trái tim" role="img">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </span>
+        <span>bởi Xuân Hải</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Điều hướng di động">
+    <button type="button" class="mobile-tab is-active" data-view="daily" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8 3v4M16 3v4M4 10h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="15.5" r="2" fill="currentColor"/></svg>
+      <span>Tờ ngày</span>
+    </button>
+    <button type="button" class="mobile-tab" data-view="loichua">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16.5H6.5A2.5 2.5 0 0 0 4 22V5.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M9 8h7M9 11.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Lời Chúa</span>
+    </button>
+    <button type="button" class="mobile-tab" data-view="monthly">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8 3v3.5M16 3v3.5M3.5 9.5h17M9 9.5v11M15 9.5v11M3.5 15h17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Tháng</span>
+    </button>
+    <button type="button" class="mobile-tab" data-view="about">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 8h9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 3"/></svg>
+      <span>Về Dòng</span>
+    </button>
+  </nav>
+
+  <!-- Native Modal Dialog: Search & Liturgical Filter -->
+  <dialog id="searchDialog" class="app-dialog" closedby="any" aria-labelledby="searchDialogTitle">
+    <div class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <h2 id="searchDialogTitle">Tra cứu Lịch Capuchin</h2>
+          <p class="dialog-sub">Tìm theo tên Thánh, lễ phụng vụ, bài đọc Tin Mừng, ngày âm/dương hoặc kỷ niệm Dòng</p>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog="searchDialog" aria-label="Đóng hộp tìm kiếm">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="search-controls">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.8" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16.2 16.2 4.2 4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" id="searchInput" placeholder="VD: Phanxicô, Padre Pio, Tết, Giáng Sinh, Ga 1, kỉ niệm..." autocomplete="off">
+          <button type="button" id="clearSearchBtn" class="clear-input-btn" hidden aria-label="Xóa từ khóa">✕</button>
+        </div>
+
+        <div class="filter-chips" id="searchFilterChips" role="group" aria-label="Lọc nhanh">
+          <button type="button" class="chip is-active" data-filter="all">Tất cả</button>
+          <button type="button" class="chip" data-filter="capuchin">✦ Lễ Dòng Capuchin</button>
+          <button type="button" class="chip" data-filter="solemn">Lễ trọng</button>
+          <button type="button" class="chip" data-filter="feast">Lễ kính</button>
+          <button type="button" class="chip" data-filter="sunday">Chúa Nhật</button>
+          <button type="button" class="chip" data-filter="lunar">Mùng 1 &amp; Rằm</button>
+        </div>
+      </div>
+
+      <div class="search-meta" id="searchMeta"></div>
+      <div class="search-results" id="searchResults" role="list"></div>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog: Daily Themes & Display Settings -->
+  <dialog id="settingsDialog" class="app-dialog" closedby="any" aria-labelledby="settingsDialogTitle">
+    <div class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <h2 id="settingsDialogTitle">Chủ đề &amp; Giao diện</h2>
+          <p class="dialog-sub">Tự động thay đổi mỗi ngày theo linh đạo Capuchin, Phanxicô &amp; Laudato Si'</p>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog="settingsDialog" aria-label="Đóng cài đặt">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="settings-body">
+        <section class="settings-section">
+          <div class="notify-shortcut-card">
+            <div class="notify-shortcut-copy">
+              <h3>🔔 Thông báo đẩy ngày lễ Capuchin</h3>
+              <p class="muted" id="settingsNotifySummary">Tự động nhắc 71 ngày Lễ &amp; Kỷ niệm Dòng Capuchin VN hằng năm.</p>
+            </div>
+            <button type="button" class="btn-nav-day btn-today" id="openNotifyFromSettingsBtn">Cài đặt →</button>
+          </div>
+        </section>
+
+        <section class="settings-section">
+          <div class="settings-row-head">
+            <div>
+              <h3>Chế độ đổi chủ đề mỗi ngày</h3>
+              <p class="muted">Mỗi ngày tự động mang một bức tranh, bảng màu và câu suy niệm riêng.</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="autoThemeToggle" checked>
+              <span class="toggle-track" aria-hidden="true"></span>
+            </label>
+          </div>
+
+          <div class="theme-grid" id="themePickerGrid" role="radiogroup" aria-label="Chọn chủ đề xem trước">
+            <!-- Rendered by JS -->
+          </div>
+        </section>
+
+        <section class="settings-section">
+          <h3>Chế độ sáng / tối</h3>
+          <div class="segmented-control" id="colorSchemeControl" role="radiogroup" aria-label="Chế độ màu">
+            <button type="button" class="seg-btn" data-scheme="system">Theo máy</button>
+            <button type="button" class="seg-btn" data-scheme="light">Sáng</button>
+            <button type="button" class="seg-btn" data-scheme="dark">Tối</button>
+          </div>
+        </section>
+
+        <section class="settings-section">
+          <h3>Cỡ chữ đọc lịch</h3>
+          <div class="segmented-control" id="textScaleControl" role="radiogroup" aria-label="Cỡ chữ">
+            <button type="button" class="seg-btn" data-scale="normal">Tiêu chuẩn</button>
+            <button type="button" class="seg-btn" data-scale="large">Chữ lớn</button>
+            <button type="button" class="seg-btn" data-scale="xlarge">Rất lớn</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog: Capuchin Feast Push Notifications -->
+  <dialog id="notifyDialog" class="app-dialog" closedby="any" aria-labelledby="notifyDialogTitle">
+    <div class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <h2 id="notifyDialogTitle">🔔 Thông báo ngày lễ Capuchin</h2>
+          <p class="dialog-sub">Nhắc tự động các ngày Lễ &amp; Kỷ niệm Dòng Capuchin VN áp dụng hằng năm</p>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog="notifyDialog" aria-label="Đóng cài đặt thông báo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="settings-body notify-body">
+        <div class="notify-status-banner" id="notifyStatusBanner" role="status" aria-live="polite"></div>
+
+        <section class="settings-section">
+          <div class="settings-row-head">
+            <div>
+              <h3>Bật thông báo đẩy trên thiết bị này</h3>
+              <p class="muted">Thông báo qua trình duyệt / ứng dụng web (PWA) theo giờ Việt Nam.</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="notifyEnabledToggle">
+              <span class="toggle-track" aria-hidden="true"></span>
+            </label>
+          </div>
+        </section>
+
+        <section class="settings-section notify-schedule-box" id="notifyScheduleSection">
+          <div class="notify-time-grid">
+            <div class="notify-field">
+              <label for="notifyTimeInput" class="notify-field-label">Giờ nhắc trong ngày lễ</label>
+              <input type="time" id="notifyTimeInput" class="notify-time-input" value="06:00">
+              <div class="notify-presets" role="group" aria-label="Chọn nhanh giờ nhắc">
+                <button type="button" class="chip" data-notify-preset="05:30">05:30</button>
+                <button type="button" class="chip" data-notify-preset="06:00">06:00</button>
+                <button type="button" class="chip" data-notify-preset="07:00">07:00</button>
+                <button type="button" class="chip" data-notify-preset="19:00">19:00</button>
+              </div>
+            </div>
+
+            <div class="notify-field">
+              <div class="notify-eve-head">
+                <label for="notifyEveTimeInput" class="notify-field-label">Nhắc trước 1 tối</label>
+                <label class="toggle-switch toggle-sm">
+                  <input type="checkbox" id="notifyEveToggle" checked>
+                  <span class="toggle-track" aria-hidden="true"></span>
+                </label>
+              </div>
+              <input type="time" id="notifyEveTimeInput" class="notify-time-input" value="20:00">
+              <p class="muted" style="font-size:0.75rem;margin-top:6px">Chuẩn bị Thánh lễ &amp; lời chúc kỷ niệm từ tối hôm trước.</p>
+            </div>
+          </div>
+
+          <div class="notify-scope-wrap">
+            <h3>Phạm vi ngày lễ thông báo</h3>
+            <div class="segmented-control" id="notifyScopeControl" role="radiogroup" aria-label="Phạm vi thông báo">
+              <button type="button" class="seg-btn is-active" data-nscope="all" id="notifyScopeAllBtn">Tất cả (71 ngày)</button>
+              <button type="button" class="seg-btn" data-nscope="major" id="notifyScopeMajorBtn">Lễ lớn &amp; Kỷ niệm VN</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="notify-actions-row">
+          <button type="button" class="btn-nav-day btn-today" id="sendTestNotifyBtn">
+            🔔 Gửi thông báo thử ngay
+          </button>
+          <button type="button" class="btn-ghost" id="downloadIcsBtn" title="Nhập một lần vào Google Calendar / Apple Calendar để báo tự động hằng năm ngay cả khi đóng trình duyệt">
+            📅 Tải lịch nhắc hằng năm (.ics)
+          </button>
+        </div>
+
+        <section class="settings-section">
+          <h3>✦ Ngày Lễ &amp; Kỷ niệm Capuchin VN sắp tới</h3>
+          <div class="notify-upcoming-list" id="notifyUpcomingList">
+            <!-- Rendered by JS -->
+          </div>
+        </section>
+
+        <p class="notify-platform-note">
+          <strong>Mẹo ổn định 100%:</strong> Thông báo web hoạt động qua Service Worker khi bạn mở ứng dụng hoặc cài làm PWA (Android/Desktop, và iPhone sau khi chọn <em>Chia sẻ → Thêm vào MH chính</em>). Để nhận báo chuông hệ thống chắc chắn mỗi năm ngay cả khi đóng hẳn trình duyệt, hãy nhấn <strong>Tải lịch nhắc hằng năm (.ics)</strong> để thêm một lần vào Lịch điện thoại.
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog: Saint / Blessed Full Biography & Portrait -->
+  <dialog id="saintDialog" class="app-dialog saint-dialog" closedby="any" aria-labelledby="saintDialogTitle">
+    <div class="dialog-panel" id="saintDialogBody">
+      <!-- Rendered dynamically by JS -->
+    </div>
+  </dialog>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
