@@ -1,5 +1,5 @@
 // Dữ liệu nội dung Dòng Anh Em Hèn Mọn Capuchin Việt Nam (đồng bộ 100% từ bản in Canva Lịch 2027),
-// hệ thống 8 chủ đề giao diện đổi mỗi ngày và 64 câu suy niệm Phanxicô / Capuchin / Laudato Si'.
+// hệ thống 8 chủ đề đổi mỗi ngày + 5 giao diện Mùa Lễ & Lễ Đặc Biệt (Giáng Sinh, Năm Mới/Tết, Phục Sinh, Đức Mẹ, Đại Lễ Trọng).
 
 export const ORDER_INFO = {
   name: 'Dòng Anh Em Hèn Mọn Capuchin - Việt Nam',
@@ -93,7 +93,7 @@ export const ORDER_INFO = {
   ],
 };
 
-export const THEMES = [
+export const DAILY_THEMES = [
   {
     id: 'capuchin',
     tag: 'Capuchin',
@@ -256,102 +256,223 @@ export const THEMES = [
   },
 ];
 
+export const FESTIVE_THEMES = [
+  {
+    id: 'christmas',
+    festive: true,
+    effect: 'snow',
+    tag: 'Giáng Sinh',
+    name: 'Đêm Thánh Giáng Sinh — Máng Cỏ Greccio',
+    subtitle: 'Vinh danh Thiên Chúa • Bình an dưới thế',
+    image: 'assets/themes/theme-christmas.jpg',
+    symbol: 'star',
+    swatch: '#9B1B26',
+    swatchGold: '#D19B2E',
+    quotes: [
+      { text: 'Vinh danh Thiên Chúa trên trời, bình an dưới thế cho loài người Chúa thương.', author: 'Tin Mừng theo Thánh Luca 2,14' },
+      { text: 'Ngôi Lời đã trở nên người phàm và cư ngụ giữa chúng ta; chúng tôi đã được nhìn thấy vinh quang của Người.', author: 'Tin Mừng theo Thánh Gioan 1,14' },
+      { text: 'Tại hang đá Greccio năm 1223, Cha Thánh Phanxicô đã muốn tận mắt chiêm ngắm sự nghèo khó và khiêm nhường vô biên của Hài Nhi Giêsu nằm trong máng cỏ.', author: 'Truyền thống Giáng Sinh Phan Sinh – Capuchin' },
+      { text: 'Một Hài Nhi đã chào đời để cứu ta, một người con đã được ban tặng cho ta; Người là Vị Cố Vấn kỳ diệu, là Thủ Lãnh Hòa Bình.', author: 'Sách Ngôn sứ Isaia 9,5' },
+      { text: 'Ánh sao Bêlem vẫn chiếu sáng trong đêm tối cho những tâm hồn đơn sơ biết quỳ gối thờ lạy và chia sẻ tình yêu với người bé nhỏ.', author: 'Suy niệm Mùa Giáng Sinh Capuchin' },
+      { text: 'Trong sự tĩnh lặng của Đêm Thánh, Thiên Chúa không đến bằng quyền lực ồn ào, nhưng đến trong hình hài một Hài Nhi để ở gần trái tim mỗi người.', author: 'Linh đạo Nhập Thể Phanxicô' },
+    ],
+  },
+  {
+    id: 'newyear',
+    festive: true,
+    effect: 'blossom',
+    tag: 'Năm Mới & Tết',
+    name: 'Xuân Mới & Tết Nguyên Đán Bình An',
+    subtitle: 'Pace e Bene • Xuân An Khang & Hồng Ân',
+    image: 'assets/themes/theme-newyear.jpg',
+    symbol: 'blossom',
+    swatch: '#B81D24',
+    swatchGold: '#D89A1C',
+    quotes: [
+      { text: 'Nguyện Đức Chúa chúc lành và gìn giữ anh em; nguyện Đức Chúa tươi nét mặt nhìn đến anh em, dủ lòng thương và ban bình an cho anh em.', author: 'Sách Dân Số 6,24–26 • Phép Lành Đầu Năm' },
+      { text: 'Đầu xuân mới, xin dâng lên Thiên Chúa mọi dự định, gia đình và công việc — để cả năm trổ sinh hoa trái Bình An và Thiện Hảo.', author: 'Lời chúc Xuân Dòng Capuchin Việt Nam' },
+      { text: 'Hãy tạ ơn Chúa vì Chúa nhân từ, muôn ngàn đời Chúa vẫn trọn tình thương — tri ân năm cũ đã qua và phó thác năm mới trong tay Chúa quan phòng.', author: 'Thánh Vịnh 118,1' },
+      { text: 'Mùa xuân không chỉ nở trên cành mai, cành đào, nhưng còn nở rộ trong từng gia đình biết yêu thương, hiếu thảo với tổ tiên và sẻ chia với người nghèo.', author: 'Suy niệm Tết Nguyên Đán Công Giáo' },
+      { text: 'Lạy Chúa, xin thánh hóa công ăn việc làm của chúng con trong năm mới, để mọi lao tác bình dị đều trở nên lời ngợi khen danh Chúa.', author: 'Kinh Mồng Ba Tết — Thánh Hóa Công Việc' },
+      { text: 'Bước vào năm mới cùng tinh thần Cha Thánh Phanxicô: sống đơn sơ, biết ơn từng ngày sống và mang niềm vui Tin Mừng đến mọi ngôi nhà.', author: 'Pace e Bene — Capuchin Việt Nam' },
+    ],
+  },
+  {
+    id: 'easter',
+    festive: true,
+    effect: 'sunmotes',
+    tag: 'Phục Sinh',
+    name: 'Mừng Chúa Phục Sinh — Ánh Sáng Allêluia',
+    subtitle: 'Chúa đã sống lại thật rồi • Allêluia!',
+    image: 'assets/themes/theme-easter.jpg',
+    symbol: 'sunrise',
+    swatch: '#9C6808',
+    swatchGold: '#D9A32A',
+    quotes: [
+      { text: 'Đây là ngày Chúa đã làm ra, nào ta hãy vui mừng hoan hỷ! Allêluia, Allêluia!', author: 'Thánh Vịnh 118,24' },
+      { text: 'Người không có ở đây, nhưng Người đã trỗi dậy rồi — hãy đi loan báo cho anh em niềm vui Phục Sinh bất diệt!', author: 'Tin Mừng theo Thánh Luca 24,6' },
+      { text: 'Bình an cho anh em! Như Chúa Cha đã sai Thầy, Thầy cũng sai anh em.', author: 'Tin Mừng theo Thánh Gioan 20,21' },
+      { text: 'Chính Ta là sự sống lại và là sự sống; ai tin vào Ta thì dù có chết cũng sẽ được sống.', author: 'Tin Mừng theo Thánh Gioan 11,25' },
+      { text: 'Mặt trời Phục Sinh xua tan mọi bóng tối của sợ hãi và thất vọng; chúng ta là những con người của bài ca Allêluia.', author: 'Thánh Augustinô — Suy niệm Mùa Phục Sinh' },
+      { text: 'Lạy Chúa Giêsu Phục Sinh, xin ở lại với chúng con trên đường Emmau cuộc đời, để lòng chúng con luôn bừng cháy khi nghe Lời Chúa.', author: 'Suy niệm Phục Sinh Capuchin' },
+    ],
+  },
+  {
+    id: 'marian',
+    festive: true,
+    effect: 'stars',
+    tag: 'Lễ Đức Mẹ',
+    name: 'Lễ Trọng Kính Đức Trinh Nữ Maria',
+    subtitle: 'Ave Maria • Mẹ Thiên Chúa & Mẹ Hội Thánh',
+    image: 'assets/themes/theme-marian.jpg',
+    symbol: 'lily',
+    swatch: '#174C8F',
+    swatchGold: '#C5963E',
+    quotes: [
+      { text: 'Linh hồn tôi ngợi khen Đức Chúa, thần trí tôi hớn hở vui mừng vì Thiên Chúa, Đấng cứu độ tôi.', author: 'Kinh Ngợi Khen Magnificat — Lc 1,46–47' },
+      { text: 'Kính chào Đức Nữ Vương, Kính chào Đức Mẹ rất thánh, Đức Maria Trinh Nữ đã trở nên Hội Thánh — được Chúa Cha chí thánh tuyển chọn.', author: 'Thánh Phanxicô Assisi — Kinh Kính Chào Đức Trinh Nữ Maria' },
+      { text: 'Vâng, tôi đây là nữ tỳ của Chúa, xin Chúa cứ làm cho tôi như lời sứ thần nói.', author: 'Tin Mừng theo Thánh Luca 1,38' },
+      { text: 'Hãy yêu mến Đức Mẹ và làm cho mọi người yêu mến Mẹ. Hãy luôn năng lần chuỗi Mân Côi!', author: 'Thánh Padre Pio thành Pietrelcina, OFMCap' },
+      { text: 'Tại nhà nguyện nhỏ Đức Mẹ các Thiên Thần (Portiuncula), Cha Thánh Phanxicô đã trao phó trọn vẹn gia đình Anh Em Hèn Mọn trong vòng tay từ mẫu của Mẹ.', author: 'Truyền thống Đức Mẹ Dòng Phan Sinh – Capuchin' },
+      { text: 'Mẹ Maria là Ngôi Sao Biển dịu hiền dẫn đường cho Giáo Hội và mỗi tín hữu tiến về bến bờ bình an của Đức Kitô.', author: 'Suy niệm Thánh Mẫu Học Công Giáo' },
+    ],
+  },
+  {
+    id: 'solemnity',
+    festive: true,
+    effect: 'sparks',
+    tag: 'Đại Lễ Trọng',
+    name: 'Đại Lễ Trọng & Bổn Mạng Dòng',
+    subtitle: 'Hiệp thông Các Thánh • Tôn vinh Thiên Chúa',
+    image: 'assets/themes/theme-solemnity.jpg',
+    symbol: 'chalice',
+    swatch: '#8A1C24',
+    swatchGold: '#C8922C',
+    quotes: [
+      { text: 'Lạy Chúa, Chúa thật là Đấng Chí Thánh, nguồn mọi sự thánh thiện — xin nhận lời ngợi khen của toàn thể Hội Thánh trong ngày đại lễ này.', author: 'Phụng Vụ Các Giờ Kinh' },
+      { text: 'Các Thánh không phải là những hình mẫu xa vời, nhưng là những người anh chị em đã dám yêu mến Chúa đến cùng giữa chính đời sống thường ngày.', author: 'Suy niệm Đại Lễ Các Thánh & Bổn Mạng' },
+      { text: 'Cầu nguyện là vũ khí mạnh mẽ nhất chúng ta có; đó là chìa khóa mở rộng trái tim Thiên Chúa.', author: 'Thánh Padre Pio, OFMCap — Bổn mạng Thỉnh sinh Fatima Bình Triệu' },
+      { text: 'Chúa là Thiên Chúa của con và là tất cả gia nghiệp của con — Deus meus et omnia.', author: 'Thánh Phanxicô Assisi — Bổn mạng Tỉnh dòng Capuchin Medan' },
+      { text: 'Máu các Thánh Tử Đạo là hạt giống trổ sinh các Kitô hữu — xin cho đức tin của chúng con luôn kiên vững và tràn đầy lòng mến.', author: 'Tôn vinh Các Thánh Tử Đạo Việt Nam' },
+      { text: 'Chúa Giêsu Kitô là Vua vũ trụ, Đấng thống trị không bằng gươm giáo, nhưng bằng tình yêu hiến tế và lòng thương xót vô biên.', author: 'Suy niệm Đại Lễ Trọng Phụng Vụ' },
+    ],
+  },
+];
+
+export const THEMES = [...DAILY_THEMES, ...FESTIVE_THEMES];
+
 export const THEME_MAP = Object.fromEntries(THEMES.map((t) => [t.id, t]));
 
 // Ánh xạ chủ đề tự động theo ngày lễ cố định hằng năm (MM-DD, áp dụng cho mọi năm)
 const ANNUAL_FIXED_THEMES = {
-  '01-01': 'peace',         // Đức Maria Mẹ Thiên Chúa - Ngày Hòa Bình Thế Giới
-  '03-19': 'sandamiano',    // Lễ Thánh Giuse
+  // Năm Mới Dương Lịch & Lễ Đức Maria Mẹ Thiên Chúa
+  '01-01': 'newyear',
+  // Mùa Giáng Sinh (Đêm Vọng 24/12, Đại Lễ 25/12 & Tuần Bát Nhật 26–31/12)
+  '12-24': 'christmas',
+  '12-25': 'christmas',
+  '12-26': 'christmas',
+  '12-27': 'christmas',
+  '12-28': 'christmas',
+  '12-29': 'christmas',
+  '12-30': 'christmas',
+  '12-31': 'christmas',
+  // Các Đại Lễ & Lễ lớn kính Đức Mẹ Maria
+  '03-25': 'marian',        // Lễ Trọng Truyền Tin
+  '05-13': 'marian',        // Đức Mẹ Fatima
+  '05-31': 'marian',        // Lễ Kính Đức Maria Thăm Viếng
+  '08-02': 'marian',        // Đức Mẹ các Thiên Thần (Portiuncula — lễ lớn Dòng Phan Sinh/Capuchin)
+  '08-15': 'marian',        // Lễ Trọng Đức Mẹ Hồn Xác Lên Trời
+  '09-08': 'marian',        // Lễ Kính Sinh Nhật Đức Trinh Nữ Maria
+  '10-07': 'marian',        // Đức Mẹ Mân Côi
+  '12-08': 'marian',        // Lễ Trọng Đức Mẹ Vô Nhiễm Nguyên Tội
+  // Các Đại Lễ Trọng & Bổn Mạng Dòng Capuchin Việt Nam
+  '03-19': 'solemnity',     // Lễ Trọng Thánh Giuse
+  '06-24': 'solemnity',     // Lễ Trọng Sinh Nhật Thánh Gioan Tẩy Giả
+  '06-29': 'solemnity',     // Lễ Trọng Thánh Phêrô và Thánh Phaolô Tông đồ
+  '09-23': 'solemnity',     // Thánh Padre Pio OFMCap — Bổn mạng Cộng đoàn Thỉnh sinh Fatima Bình Triệu
+  '10-04': 'solemnity',     // Lễ Trọng Thánh Phanxicô Assisi — Bổn mạng Tỉnh dòng Capuchin Medan
+  '11-01': 'solemnity',     // Lễ Trọng Các Thánh Nam Nữ
+  '11-24': 'solemnity',     // Lễ Trọng Các Thánh Tử Đạo Việt Nam
+  // Các ngày kỷ niệm đặc trưng Dòng Phan Sinh – Capuchin & Laudato Si'
   '05-19': 'capuchin',      // Thánh Crispin thành Viterbo OFMCap
   '05-24': 'laudatosi',     // Kỷ niệm Thông điệp Laudato Si' & Cung hiến Vương cung Thánh đường Thánh Phanxicô Assisi
   '06-13': 'phanxico',      // Thánh Antôn Padova
   '07-03': 'sandamiano',    // Kỷ niệm Sắc chỉ Religionis Zelus (03/07/1528) - 500 Năm Capuchino
   '07-21': 'capuchin',      // Thánh Lorenzo thành Brindisi OFMCap
-  '08-02': 'peace',         // Đức Mẹ các Thiên Thần (Portiuncula)
   '08-11': 'phanxico',      // Thánh Clara Assisi
-  '08-15': 'peace',         // Đức Mẹ Hồn Xác Lên Trời
   '09-01': 'laudatosi',     // Khai mạc Mùa Tạo Vật (Season of Creation)
   '09-14': 'sandamiano',    // Lễ Suy Tôn Thánh Giá
   '09-17': 'sandamiano',    // Dấu Thánh Cha Thánh Phanxicô Assisi
-  '09-23': 'capuchin',      // Thánh Padre Pio OFMCap - Bổn mạng cộng đoàn Thỉnh sinh Fatima Bình Triệu
-  '10-04': 'phanxico',      // Lễ Trọng Thánh Phanxicô Assisi - Bổn mạng Tỉnh dòng Capuchin Medan
-  '11-01': 'canticle',      // Lễ Các Thánh Nam Nữ
   '11-02': 'contemplation', // Lễ Cầu Cho Các Tín Hữu Đã Qua Đời
-  '11-24': 'sandamiano',    // Các Thánh Tử Đạo Việt Nam
-  '12-08': 'peace',         // Đức Mẹ Vô Nhiễm Nguyên Tội
-  '12-25': 'sandamiano',    // Lễ Chúa Giáng Sinh
 };
 
-// Các ngày lễ di động thay đổi theo từng năm cụ thể (Tết Âm lịch, Mùa Chay, Phục Sinh, Mùa Vọng...)
+// Các ngày lễ di động thay đổi theo từng năm cụ thể (ưu tiên cao hơn ngày cố định khi lễ bị chuyển ngày)
 const SPECIAL_DATE_THEMES = {
-  // 2026-12
-  '2026-12-27': 'brotherhood',   // Lễ Thánh Gia Thất 2026
   // 2027 (Đinh Mùi)
-  '2027-01-03': 'canticle',      // Lễ Chúa Hiển Linh 2027
-  '2027-02-06': 'canticle',      // Mồng Một Tết Đinh Mùi - Cầu Bình An Năm Mới
-  '2027-02-07': 'brotherhood',   // Mồng Hai Tết - Kính nhớ tổ tiên, ông bà cha mẹ
-  '2027-02-08': 'capuchin',      // Mồng Ba Tết - Thánh hóa công ăn việc làm
-  '2027-02-10': 'contemplation', // Lễ Tro - Khai mạc Mùa Chay
+  '2027-01-03': 'christmas',     // Lễ Chúa Hiển Linh 2027
+  '2027-02-06': 'newyear',       // Mồng Một Tết Đinh Mùi
+  '2027-02-07': 'newyear',       // Mồng Hai Tết Đinh Mùi
+  '2027-02-08': 'newyear',       // Mồng Ba Tết Đinh Mùi
+  '2027-02-10': 'contemplation', // Thứ Tư Lễ Tro - Khai mạc Mùa Chay
   '2027-03-21': 'sandamiano',    // Chúa Nhật Lễ Lá
-  '2027-03-25': 'contemplation', // Thứ Năm Tuần Thánh
+  '2027-03-25': 'contemplation', // Thứ Năm Tuần Thánh (ưu tiên hơn 25/03)
   '2027-03-26': 'sandamiano',    // Thứ Sáu Tuần Thánh
   '2027-03-27': 'contemplation', // Thứ Bảy Tuần Thánh
-  '2027-03-28': 'canticle',      // Chúa Nhật Phục Sinh
-  '2027-04-04': 'peace',         // Chúa Nhật Lòng Thương Xót Chúa
-  '2027-05-09': 'canticle',      // Lễ Chúa Thăng Thiên
-  '2027-05-16': 'sandamiano',    // Lễ Chúa Thánh Thần Hiện Xuống
+  '2027-03-28': 'easter',        // Chúa Nhật Mừng Chúa Phục Sinh
+  '2027-04-04': 'easter',        // Chúa Nhật Lòng Thương Xót Chúa
+  '2027-04-05': 'marian',        // Lễ Truyền Tin (chuyển sau Tuần Bát Nhật PS)
+  '2027-05-09': 'easter',        // Lễ Chúa Thăng Thiên
+  '2027-05-16': 'easter',        // Lễ Chúa Thánh Thần Hiện Xuống
   '2027-11-28': 'contemplation', // Chúa Nhật I Mùa Vọng 2027
-  '2027-12-26': 'brotherhood',   // Lễ Thánh Gia Thất 2027
   // 2028 (Mậu Thân)
-  '2028-01-02': 'canticle',      // Lễ Chúa Hiển Linh 2028
-  '2028-01-26': 'canticle',      // Mồng Một Tết Mậu Thân
-  '2028-01-27': 'brotherhood',   // Mồng Hai Tết Mậu Thân
-  '2028-01-28': 'capuchin',      // Mồng Ba Tết Mậu Thân
+  '2028-01-02': 'christmas',     // Lễ Chúa Hiển Linh 2028
+  '2028-01-26': 'newyear',       // Mồng Một Tết Mậu Thân
+  '2028-01-27': 'newyear',       // Mồng Hai Tết Mậu Thân
+  '2028-01-28': 'newyear',       // Mồng Ba Tết Mậu Thân
   '2028-03-01': 'contemplation', // Thứ Tư Lễ Tro 2028
-  '2028-03-20': 'sandamiano',    // Lễ Thánh Giuse (chuyển sang Thứ Hai)
+  '2028-03-20': 'solemnity',     // Lễ Thánh Giuse (chuyển sang Thứ Hai)
   '2028-04-09': 'sandamiano',    // Chúa Nhật Lễ Lá 2028
   '2028-04-13': 'contemplation', // Thứ Năm Tuần Thánh
   '2028-04-14': 'sandamiano',    // Thứ Sáu Tuần Thánh
   '2028-04-15': 'contemplation', // Thứ Bảy Tuần Thánh
-  '2028-04-16': 'canticle',      // Chúa Nhật Phục Sinh 2028
-  '2028-04-23': 'peace',         // Chúa Nhật Lòng Thương Xót Chúa
-  '2028-05-28': 'canticle',      // Lễ Chúa Thăng Thiên 2028
-  '2028-06-04': 'sandamiano',    // Lễ Chúa Thánh Thần Hiện Xuống 2028
+  '2028-04-16': 'easter',        // Chúa Nhật Phục Sinh 2028
+  '2028-04-23': 'easter',        // Chúa Nhật Lòng Thương Xót Chúa
+  '2028-05-28': 'easter',        // Lễ Chúa Thăng Thiên 2028
+  '2028-06-04': 'easter',        // Lễ Chúa Thánh Thần Hiện Xuống 2028
   '2028-12-03': 'contemplation', // Chúa Nhật I Mùa Vọng 2028
-  '2028-12-31': 'brotherhood',   // Lễ Thánh Gia Thất 2028
   // 2029 (Kỷ Dậu)
-  '2029-01-07': 'canticle',      // Lễ Chúa Hiển Linh 2029
-  '2029-02-13': 'canticle',      // Mồng Một Tết Kỷ Dậu
+  '2029-01-07': 'christmas',     // Lễ Chúa Hiển Linh 2029
+  '2029-02-13': 'newyear',       // Mồng Một Tết Kỷ Dậu
   '2029-02-14': 'contemplation', // Thứ Tư Lễ Tro • Mồng Hai Tết Kỷ Dậu
-  '2029-02-15': 'capuchin',      // Mồng Ba Tết Kỷ Dậu
-  '2029-03-25': 'sandamiano',    // Chúa Nhật Lễ Lá 2029
+  '2029-02-15': 'newyear',       // Mồng Ba Tết Kỷ Dậu
+  '2029-03-25': 'sandamiano',    // Chúa Nhật Lễ Lá 2029 (ưu tiên hơn 25/03)
   '2029-03-29': 'contemplation', // Thứ Năm Tuần Thánh
   '2029-03-30': 'sandamiano',    // Thứ Sáu Tuần Thánh
   '2029-03-31': 'contemplation', // Thứ Bảy Tuần Thánh
-  '2029-04-01': 'canticle',      // Chúa Nhật Phục Sinh 2029
-  '2029-04-08': 'peace',         // Chúa Nhật Lòng Thương Xót Chúa
-  '2029-04-09': 'peace',         // Lễ Truyền Tin (chuyển sau Tuần Bát Nhật PS)
-  '2029-05-13': 'canticle',      // Lễ Chúa Thăng Thiên 2029
-  '2029-05-20': 'sandamiano',    // Lễ Chúa Thánh Thần Hiện Xuống 2029
+  '2029-04-01': 'easter',        // Chúa Nhật Phục Sinh 2029
+  '2029-04-08': 'easter',        // Chúa Nhật Lòng Thương Xót Chúa
+  '2029-04-09': 'marian',        // Lễ Truyền Tin (chuyển sau Tuần Bát Nhật PS)
+  '2029-05-13': 'easter',        // Lễ Chúa Thăng Thiên 2029 (ưu tiên hơn 13/05)
+  '2029-05-20': 'easter',        // Lễ Chúa Thánh Thần Hiện Xuống 2029
   '2029-12-02': 'contemplation', // Chúa Nhật I Mùa Vọng 2029
-  '2029-12-30': 'brotherhood',   // Lễ Thánh Gia Thất 2029
   // 2030 (Canh Tuất)
-  '2030-01-06': 'canticle',      // Lễ Chúa Hiển Linh 2030
-  '2030-02-02': 'canticle',      // Mồng Một Tết Canh Tuất
-  '2030-02-03': 'brotherhood',   // Mồng Hai Tết Canh Tuất
-  '2030-02-04': 'capuchin',      // Mồng Ba Tết Canh Tuất
+  '2030-01-06': 'christmas',     // Lễ Chúa Hiển Linh 2030
+  '2030-02-02': 'newyear',       // Mồng Một Tết Canh Tuất
+  '2030-02-03': 'newyear',       // Mồng Hai Tết Canh Tuất
+  '2030-02-04': 'newyear',       // Mồng Ba Tết Canh Tuất
   '2030-03-06': 'contemplation', // Thứ Tư Lễ Tro 2030
   '2030-04-14': 'sandamiano',    // Chúa Nhật Lễ Lá 2030
   '2030-04-18': 'contemplation', // Thứ Năm Tuần Thánh
   '2030-04-19': 'sandamiano',    // Thứ Sáu Tuần Thánh
   '2030-04-20': 'contemplation', // Thứ Bảy Tuần Thánh
-  '2030-04-21': 'canticle',      // Chúa Nhật Phục Sinh 2030
-  '2030-04-28': 'peace',         // Chúa Nhật Lòng Thương Xót Chúa
-  '2030-06-02': 'canticle',      // Lễ Chúa Thăng Thiên 2030
-  '2030-06-09': 'sandamiano',    // Lễ Chúa Thánh Thần Hiện Xuống 2030
+  '2030-04-21': 'easter',        // Chúa Nhật Phục Sinh 2030
+  '2030-04-28': 'easter',        // Chúa Nhật Lòng Thương Xót Chúa
+  '2030-06-02': 'easter',        // Lễ Chúa Thăng Thiên 2030
+  '2030-06-09': 'easter',        // Lễ Chúa Thánh Thần Hiện Xuống 2030
+  '2030-11-23': 'solemnity',     // Các Thánh Tử Đạo Việt Nam (chuyển sang Thứ Bảy)
   '2030-12-01': 'contemplation', // Chúa Nhật I Mùa Vọng 2030
-  '2030-12-09': 'peace',         // Lễ Đức Mẹ Vô Nhiễm (chuyển sang Thứ Hai)
-  '2030-12-29': 'brotherhood',   // Lễ Thánh Gia Thất 2030
+  '2030-12-08': 'contemplation', // Chúa Nhật II Mùa Vọng 2030 (Vô Nhiễm chuyển sang 09/12)
+  '2030-12-09': 'marian',        // Lễ Đức Mẹ Vô Nhiễm (chuyển sang Thứ Hai)
 };
 
 const MONTH_OFFSETS = [0, 0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
@@ -368,23 +489,252 @@ export function getDayOfYear(dayObj) {
 
 export function getAutoThemeForDay(dayObj) {
   const md = dayObj.iso ? dayObj.iso.slice(5, 10) : `${String(dayObj.month).padStart(2, '0')}-${String(dayObj.day).padStart(2, '0')}`;
-  const specialId = SPECIAL_DATE_THEMES[dayObj.iso] || ANNUAL_FIXED_THEMES[md];
-  if (specialId && THEME_MAP[specialId]) {
-    return THEME_MAP[specialId];
+  const feastUp = String(dayObj.feast || '').toUpperCase();
+  const lunar = String(dayObj.lunar || '');
+
+  // 1. Ưu tiên cao nhất: ánh xạ ngày di động chính xác theo từng năm (Tuần Thánh, Tết, Lễ chuyển ngày...)
+  if (SPECIAL_DATE_THEMES[dayObj.iso] && THEME_MAP[SPECIAL_DATE_THEMES[dayObj.iso]]) {
+    return THEME_MAP[SPECIAL_DATE_THEMES[dayObj.iso]];
   }
-  const doy = getDayOfYear(dayObj);
-  // Mùa Tạo Vật (01/09 - 04/10): ưu tiên xuất hiện nhiều hơn Laudato Si' & Bài Ca Tạo Vật
+
+  // 2. Tự động nhận diện các Đại Lễ & Mùa Lễ di động áp dụng cho mọi năm (2026–2030+)
+  if (/HIỂN LINH/.test(feastUp)) {
+    return THEME_MAP.christmas;
+  }
+  if (/^(01|02|03)\/01$/.test(lunar) || /MỒNG (MỘT|HAI|BA) TẾT/.test(feastUp)) {
+    return THEME_MAP.newyear;
+  }
+  if (!/TUẦN THÁNH/.test(feastUp) && /MỪNG CHÚA PHỤC SINH|TUẦN BÁT NHẬT (PS|PHỤC SINH)|LÒNG THƯƠNG XÓT CHÚA|THĂNG THIÊN|HIỆN XUỐNG/.test(feastUp)) {
+    return THEME_MAP.easter;
+  }
+  if (/ĐỨC MARIA MẸ HỘI THÁNH|LỄ TRUYỀN TIN|ĐỨC MẸ VÔ NHIỄM|ĐỨC MẸ HỒN XÁC/.test(feastUp)) {
+    return THEME_MAP.marian;
+  }
+  if (/CHÚA BA NGÔI|MÌNH VÀ MÁU|THÁNH TÂM CHÚA GIÊSU|KITÔ VUA/.test(feastUp)) {
+    return THEME_MAP.solemnity;
+  }
+
+  // 3. Ngày lễ cố định hằng năm (MM-DD)
+  if (ANNUAL_FIXED_THEMES[md] && THEME_MAP[ANNUAL_FIXED_THEMES[md]]) {
+    return THEME_MAP[ANNUAL_FIXED_THEMES[md]];
+  }
+
+  // 4. Các Lễ Trọng phụng vụ hoặc Lễ Trọng Dòng Capuchin khác chưa liệt kê riêng
+  if (dayObj.rank === 'Lễ trọng' || dayObj.capRank === 'Lễ trọng') {
+    return THEME_MAP.solemnity;
+  }
+
+  // 5. Mùa Tạo Vật (01/09 - 04/10): ưu tiên xuất hiện nhiều hơn Laudato Si' & Bài Ca Tạo Vật
   if ((dayObj.month === 9 && dayObj.day % 3 === 0) || (dayObj.month === 10 && dayObj.day <= 3 && dayObj.day % 2 === 1)) {
     return dayObj.day % 2 === 0 ? THEME_MAP.laudatosi : THEME_MAP.canticle;
   }
-  // Nếu ngày có lễ Dòng Capuchin đặc biệt mà không trùng chủ đề liền trước -> luân phiên ưu tiên nhóm Capuchin/Phanxicô/Tình Huynh Đệ
-  const idx = (doy - 1) % THEMES.length;
-  return THEMES[idx];
+
+  // 6. Ngày thường: luân phiên đều đặn 8 chủ đề hằng ngày (Capuchin, Phanxicô, Laudato Si'...)
+  const doy = getDayOfYear(dayObj);
+  const idx = (doy - 1) % DAILY_THEMES.length;
+  return DAILY_THEMES[idx];
+}
+
+export function getFestiveGreeting(dayObj, theme) {
+  if (!theme?.festive) return null;
+  const md = dayObj.iso ? dayObj.iso.slice(5, 10) : '';
+  const feastUp = String(dayObj.feast || '').toUpperCase();
+  const capUp = String(dayObj.capFeast || '').toUpperCase();
+  const lunar = String(dayObj.lunar || '');
+
+  if (theme.id === 'christmas') {
+    if (md === '12-24') {
+      return {
+        icon: '⭐',
+        title: 'Đêm Thánh Vọng Chúa Giáng Sinh',
+        subtitle: 'Vinh danh Thiên Chúa trên trời — Bình an dưới thế cho loài người Chúa thương (Lc 2,14)',
+      };
+    }
+    if (md === '12-25') {
+      return {
+        icon: '🌟',
+        title: 'Chúc Mừng Đại Lễ Chúa Giáng Sinh!',
+        subtitle: 'Ngôi Lời đã trở nên người phàm và cư ngụ giữa chúng ta (Ga 1,14) • Pace e Bene',
+      };
+    }
+    if (/HIỂN LINH/.test(feastUp)) {
+      return {
+        icon: '✨',
+        title: 'Mừng Đại Lễ Chúa Hiển Linh',
+        subtitle: 'Ánh sao Bêlem dẫn lối muôn dân đến bái thờ Hài Nhi Giêsu',
+      };
+    }
+    if (/THÁNH GIA/.test(feastUp)) {
+      return {
+        icon: '🏠',
+        title: 'Mừng Lễ Thánh Gia Thất',
+        subtitle: 'Nguyện chúc mọi gia đình tràn đầy bình an, hiệp nhất và tình yêu Chúa Giêsu',
+      };
+    }
+    if (dayObj.month === 12 && dayObj.day >= 26) {
+      return {
+        icon: '❄️',
+        title: 'Tuần Bát Nhật Mừng Chúa Giáng Sinh',
+        subtitle: 'Hiệp thông trong niềm vui Máng Cỏ Greccio cùng Anh Em Capuchin Việt Nam',
+      };
+    }
+    return {
+      icon: '⭐',
+      title: 'Giao diện Mùa Giáng Sinh — Đêm Thánh Greccio',
+      subtitle: 'Tự động kích hoạt vào Đêm Vọng 24/12, Đại Lễ 25/12, Tuần Bát Nhật & Lễ Hiển Linh',
+    };
+  }
+
+  if (theme.id === 'newyear') {
+    if (md === '01-01') {
+      return {
+        icon: '🌸',
+        title: 'Chúc Mừng Năm Mới — Bình An và Thiện Hảo!',
+        subtitle: 'Lễ Trọng Đức Maria Mẹ Thiên Chúa • Ngày Thế Giới Cầu Nguyện Cho Hòa Bình',
+      };
+    }
+    if (lunar === '01/01' || /MỒNG MỘT TẾT/.test(feastUp)) {
+      return {
+        icon: '🌼',
+        title: 'Chúc Mừng Tết Nguyên Đán — Xuân An Khang & Thánh Đức!',
+        subtitle: 'Mồng Một Tết • Cầu Bình An cho Năm Mới trong ân sủng Chúa • Pace e Bene',
+      };
+    }
+    if (lunar === '02/01' || /MỒNG HAI TẾT/.test(feastUp)) {
+      return {
+        icon: '🏮',
+        title: 'Mồng Hai Tết — Kính Nhớ Tổ Tiên, Ông Bà Cha Mẹ',
+        subtitle: 'Tri ân nguồn cội trong tình yêu thương và lời cầu nguyện hiếu thảo',
+      };
+    }
+    if (lunar === '03/01' || /MỒNG BA TẾT/.test(feastUp)) {
+      return {
+        icon: '🌾',
+        title: 'Mồng Ba Tết — Thánh Hóa Công Ăn Việc Làm',
+        subtitle: 'Xin Chúa chúc lành cho mọi lao tác và sứ mạng trong năm mới',
+      };
+    }
+    return {
+      icon: '🌼',
+      title: 'Giao diện Năm Mới & Tết Nguyên Đán',
+      subtitle: 'Tự động kích hoạt vào Tết Dương lịch 01/01 và Mùng 1–3 Tết Nguyên Đán hằng năm',
+    };
+  }
+
+  if (theme.id === 'easter') {
+    if (/THĂNG THIÊN/.test(feastUp)) {
+      return {
+        icon: '☀️',
+        title: 'Mừng Đại Lễ Chúa Giêsu Lên Trời',
+        subtitle: 'Allêluia! Thầy ở cùng anh em mọi ngày cho đến tận thế (Mt 28,20)',
+      };
+    }
+    if (/HIỆN XUỐNG/.test(feastUp)) {
+      return {
+        icon: '🕊️',
+        title: 'Mừng Đại Lễ Chúa Thánh Thần Hiện Xuống',
+        subtitle: 'Lạy Chúa Thánh Thần, xin canh tân bộ mặt trái đất và thắp lửa con tim chúng con',
+      };
+    }
+    if (/LÒNG THƯƠNG XÓT/.test(feastUp)) {
+      return {
+        icon: '🌅',
+        title: 'Chúa Nhật Kính Lòng Thương Xót Chúa',
+        subtitle: 'Lạy Chúa Giêsu, con tín thác vào Chúa — Allêluia!',
+      };
+    }
+    if (/TUẦN BÁT NHẬT/.test(feastUp)) {
+      return {
+        icon: '✨',
+        title: 'Tuần Bát Nhật Mừng Chúa Phục Sinh',
+        subtitle: 'Đây là ngày Chúa đã làm ra, nào ta hãy vui mừng hoan hỷ — Allêluia!',
+      };
+    }
+    if (/MỪNG CHÚA PHỤC SINH|LỄ CHÚA PHỤC SINH/.test(feastUp)) {
+      return {
+        icon: '🌅',
+        title: 'Chúc Mừng Đại Lễ Chúa Phục Sinh — Allêluia!',
+        subtitle: 'Chúa đã sống lại thật rồi! Nguyện ánh sáng Phục Sinh tràn ngập tâm hồn bạn',
+      };
+    }
+    return {
+      icon: '🌅',
+      title: 'Giao diện Mùa Phục Sinh — Ánh Sáng Allêluia',
+      subtitle: 'Tự động kích hoạt vào Đại Lễ Phục Sinh, Tuần Bát Nhật, Thăng Thiên & Hiện Xuống',
+    };
+  }
+
+  if (theme.id === 'marian') {
+    const isRealMarianDay =
+      /ĐỨC MẸ|ĐỨC MARIA|TRUYỀN TIN|MÂN CÔI|VÔ NHIỄM|HỒN XÁC|THĂM VIẾNG|FATIMA/.test(feastUp) ||
+      /ĐỨC MẸ/.test(capUp);
+    if (isRealMarianDay) {
+      return {
+        icon: '💙',
+        title: 'Mừng Lễ Kính Đức Trinh Nữ Maria',
+        subtitle: 'Xin Mẹ Maria cầu bầu và gìn giữ cộng đoàn trong bình an Thiên Chúa — Ave Maria',
+      };
+    }
+    return {
+      icon: '💙',
+      title: 'Giao diện Lễ Trọng Đức Mẹ Maria',
+      subtitle: 'Tự động kích hoạt vào các Lễ Trọng & Lễ lớn kính Đức Mẹ (Vô Nhiễm, Lên Trời, Mân Côi, Portiuncula…)',
+    };
+  }
+
+  // solemnity
+  if (md === '10-04') {
+    return {
+      icon: '✦',
+      title: 'Đại Lễ Thánh Phanxicô Assisi — Bổn Mạng Tỉnh Dòng Medan',
+      subtitle: 'Pace e Bene! Chúc mừng Lễ Bổn Mạng Tỉnh Dòng Anh Em Hèn Mọn Capuchin Medan',
+    };
+  }
+  if (md === '09-23') {
+    return {
+      icon: '✦',
+      title: 'Lễ Thánh Padre Pio — Bổn Mạng Cộng Đoàn Thỉnh Sinh',
+      subtitle: 'Chúc mừng Lễ Bổn Mạng Cộng Đoàn Thỉnh Sinh Capuchin Fatima Bình Triệu!',
+    };
+  }
+  if (md === '11-24' || /TỬ ĐẠO VIỆT NAM/.test(feastUp)) {
+    return {
+      icon: '✦',
+      title: 'Đại Lễ Các Thánh Tử Đạo Việt Nam',
+      subtitle: 'Hiệp cùng Giáo Hội Việt Nam tôn vinh các chứng nhân anh dũng của Đức Tin',
+    };
+  }
+  if (md === '11-01') {
+    return {
+      icon: '✦',
+      title: 'Đại Lễ Các Thánh Nam Nữ',
+      subtitle: 'Hiệp thông cùng toàn thể các Thánh trên trời ca ngợi Thiên Chúa',
+    };
+  }
+  if (md === '03-19' || /THÁNH GIUSE/.test(feastUp)) {
+    return {
+      icon: '✦',
+      title: 'Đại Lễ Thánh Giuse — Bạn Trăm Năm Đức Maria',
+      subtitle: 'Xin Thánh Cả Giuse che chở Giáo Hội, các gia đình và anh em Capuchin',
+    };
+  }
+  if (dayObj.rank === 'Lễ trọng' || dayObj.capRank === 'Lễ trọng' || /BA NGÔI|MÌNH VÀ MÁU|THÁNH TÂM|KITÔ VUA|GIOAN|PHÊRÔ/.test(feastUp)) {
+    return {
+      icon: '✦',
+      title: 'Đại Lễ Trọng Phụng Vụ Công Giáo',
+      subtitle: 'Cùng Giáo Hội hiệp thông tôn vinh mầu nhiệm thánh trong ngày đại lễ',
+    };
+  }
+  return {
+    icon: '✦',
+    title: 'Giao diện Đại Lễ Trọng & Bổn Mạng Dòng',
+    subtitle: 'Tự động kích hoạt vào Lễ Thánh Phanxicô (04/10), Padre Pio (23/09), Thánh Giuse & các Lễ Trọng',
+  };
 }
 
 export function getQuoteForDay(dayObj, theme) {
   const doy = getDayOfYear(dayObj);
-  const pool = theme.quotes && theme.quotes.length ? theme.quotes : THEMES[0].quotes;
+  const pool = theme.quotes && theme.quotes.length ? theme.quotes : DAILY_THEMES[0].quotes;
   const idx = Math.floor((doy + dayObj.month * 3) % pool.length);
   return pool[idx];
 }

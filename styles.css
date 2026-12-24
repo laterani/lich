@@ -148,6 +148,66 @@
   --theme-hero-scrim: linear-gradient(180deg, rgb(22 14 34 / 0.3) 0%, rgb(22 14 34 / 0.12) 45%, rgb(38 22 52 / 0.85) 100%);
 }
 
+/* ==========================================================================
+   5 Festive & Special Liturgical Feast Themes — Christmas, New Year/Tết,
+   Easter Resurrection, Marian Solemnities, and Major Feasts/Patron Days
+   ========================================================================== */
+
+:root[data-theme="christmas"] {
+  --theme-accent: light-dark(#9b1b26, #f07d86);
+  --theme-accent-deep: light-dark(#671019, #cc5b64);
+  --theme-accent-soft: light-dark(#fcecef, #33191d);
+  --theme-gold: light-dark(#d19b2e, #f2c868);
+  --theme-page-wash: light-dark(#fcf4ef, #12101a);
+  --theme-hero-scrim: linear-gradient(180deg, rgb(14 20 44 / 0.3) 0%, rgb(20 14 32 / 0.1) 42%, rgb(68 12 20 / 0.86) 100%);
+  --ribbon-start: light-dark(#9b1b26, #6e1520);
+  --ribbon-end: light-dark(#671019, #420a12);
+}
+
+:root[data-theme="newyear"] {
+  --theme-accent: light-dark(#b81d24, #f58376);
+  --theme-accent-deep: light-dark(#821117, #d46054);
+  --theme-accent-soft: light-dark(#fef1e6, #341b17);
+  --theme-gold: light-dark(#d89a1c, #f6c959);
+  --theme-page-wash: light-dark(#fef8ec, #18110e);
+  --theme-hero-scrim: linear-gradient(180deg, rgb(52 14 10 / 0.24) 0%, rgb(60 22 10 / 0.08) 44%, rgb(92 16 14 / 0.84) 100%);
+  --ribbon-start: light-dark(#b81d24, #7e151a);
+  --ribbon-end: light-dark(#821117, #4d0a0e);
+}
+
+:root[data-theme="easter"] {
+  --theme-accent: light-dark(#9c6808, #f2c45a);
+  --theme-accent-deep: light-dark(#6f4802, #d4a336);
+  --theme-accent-soft: light-dark(#fdf6df, #2f2512);
+  --theme-gold: light-dark(#d9a32a, #f8d87a);
+  --theme-page-wash: light-dark(#fdfaf0, #16130c);
+  --theme-hero-scrim: linear-gradient(180deg, rgb(42 30 8 / 0.24) 0%, rgb(52 38 10 / 0.08) 44%, rgb(82 54 6 / 0.82) 100%);
+  --ribbon-start: light-dark(#9c6808, #6e4808);
+  --ribbon-end: light-dark(#6f4802, #442a04);
+}
+
+:root[data-theme="marian"] {
+  --theme-accent: light-dark(#174c8f, #7db9f5);
+  --theme-accent-deep: light-dark(#0e3363, #5293db);
+  --theme-accent-soft: light-dark(#eaf3fd, #142236);
+  --theme-gold: light-dark(#c5963e, #e8c16f);
+  --theme-page-wash: light-dark(#eef5fc, #0e141f);
+  --theme-hero-scrim: linear-gradient(180deg, rgb(10 24 52 / 0.3) 0%, rgb(12 28 58 / 0.1) 44%, rgb(14 38 78 / 0.85) 100%);
+  --ribbon-start: light-dark(#174c8f, #143f78);
+  --ribbon-end: light-dark(#0e3363, #0b2447);
+}
+
+:root[data-theme="solemnity"] {
+  --theme-accent: light-dark(#8a1c24, #ee848c);
+  --theme-accent-deep: light-dark(#5d0f15, #ce616a);
+  --theme-accent-soft: light-dark(#fbeded, #32181b);
+  --theme-gold: light-dark(#c8922c, #eabc60);
+  --theme-page-wash: light-dark(#faf2ee, #161011);
+  --theme-hero-scrim: linear-gradient(180deg, rgb(42 10 14 / 0.28) 0%, rgb(46 14 16 / 0.1) 44%, rgb(74 14 18 / 0.85) 100%);
+  --ribbon-start: light-dark(#8a1c24, #66151c);
+  --ribbon-end: light-dark(#5d0f15, #3d090e);
+}
+
 /* Base Reset */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -3193,6 +3253,232 @@ dialog.app-dialog::backdrop {
   gap: 10px;
 }
 
+.theme-group-heading {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--theme-accent);
+  padding: 6px 2px 2px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.theme-group-heading:not(:first-child) {
+  margin-top: 8px;
+}
+
+.theme-card-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  background: rgb(20 12 8 / 0.72);
+  color: #fce29a;
+  backdrop-filter: blur(4px);
+}
+
+.theme-thumb-wrap {
+  position: relative;
+}
+
+/* ==========================================================================
+   Festive & Special Feast Atmosphere (Compositor-Only + Reduced-Motion Safe)
+   ========================================================================== */
+.festive-atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+  display: none;
+}
+
+:root[data-festive="true"] .festive-atmosphere {
+  display: block;
+}
+
+:root[data-festive="true"] .daily-sheet-layout {
+  border-color: color-mix(in srgb, var(--theme-gold) 52%, var(--border-subtle));
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--theme-gold) 32%, transparent),
+    var(--shadow-card);
+}
+
+:root[data-festive="true"] .app-header {
+  border-bottom-color: color-mix(in srgb, var(--theme-gold) 45%, var(--border-subtle));
+}
+
+.app-header,
+.app-main,
+.app-footer,
+.mobile-bottom-nav {
+  position: relative;
+  z-index: 3;
+}
+.app-header {
+  position: sticky;
+  z-index: 40;
+}
+.mobile-bottom-nav {
+  position: fixed;
+  z-index: 45;
+}
+
+.festive-particle {
+  position: absolute;
+  top: -8%;
+  left: var(--x, 50%);
+  font-size: var(--sz, 14px);
+  color: var(--p-color, var(--theme-gold));
+  opacity: 0;
+  will-change: transform, opacity;
+  user-select: none;
+}
+
+@keyframes festive-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--op, 0.45);
+  }
+  85% {
+    opacity: var(--op, 0.4);
+  }
+  100% {
+    transform: translate3d(var(--drift, 28px), 108vh, 0) rotate(var(--rot, 160deg));
+    opacity: 0;
+  }
+}
+
+@keyframes festive-rise {
+  0% {
+    transform: translate3d(0, 102vh, 0) scale(0.7);
+    opacity: 0;
+  }
+  20% {
+    opacity: var(--op, 0.42);
+  }
+  80% {
+    opacity: var(--op, 0.34);
+  }
+  100% {
+    transform: translate3d(var(--drift, 16px), -8vh, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes festive-twinkle {
+  0%, 100% {
+    transform: scale(0.85);
+    opacity: 0.14;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: var(--op, 0.52);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-festive="true"]:not([data-festive-motion="paused"]) .festive-particle.is-fall {
+    animation: festive-fall var(--dur, 16s) linear var(--delay, 0s) infinite;
+  }
+  :root[data-festive="true"]:not([data-festive-motion="paused"]) .festive-particle.is-rise {
+    animation: festive-rise var(--dur, 17s) ease-in-out var(--delay, 0s) infinite;
+  }
+  :root[data-festive="true"]:not([data-festive-motion="paused"]) .festive-particle.is-twinkle {
+    top: var(--y, 12%);
+    animation: festive-twinkle var(--dur, 6s) ease-in-out var(--delay, 0s) infinite;
+  }
+}
+
+:root[data-festive-motion="paused"] .festive-atmosphere {
+  display: none;
+}
+
+/* Festive Greeting Ribbon above Daily Sheet */
+.festive-ribbon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding: 10px 16px;
+  border-radius: 16px;
+  background: linear-gradient(120deg, var(--ribbon-start, var(--theme-accent)) 0%, var(--ribbon-end, var(--theme-accent-deep)) 100%);
+  color: #fffaf2;
+  border: 1px solid color-mix(in srgb, var(--theme-gold) 65%, transparent);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--ribbon-start, var(--theme-accent)) 26%, transparent);
+}
+
+.festive-ribbon-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+
+.festive-ribbon-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.festive-ribbon-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.festive-ribbon-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(0.92rem, 0.85rem + 0.3vw, 1.05rem);
+  line-height: 1.3;
+}
+
+.festive-ribbon-sub {
+  font-size: 0.78rem;
+  opacity: 0.92;
+  line-height: 1.35;
+}
+
+.festive-motion-btn {
+  border: 1px solid color-mix(in srgb, currentColor 34%, transparent);
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  color: inherit;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.festive-motion-btn:hover {
+  background: color-mix(in srgb, currentColor 22%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .festive-motion-btn {
+    display: none;
+  }
+}
+
 .theme-card-btn {
   border: 2px solid var(--border-subtle);
   background: var(--bg-surface-2);
@@ -3212,7 +3498,9 @@ dialog.app-dialog::backdrop {
 }
 
 .theme-thumb {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
 }

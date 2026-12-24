@@ -1,8 +1,11 @@
 import {
   ORDER_INFO,
+  DAILY_THEMES,
+  FESTIVE_THEMES,
   THEMES,
   THEME_MAP,
   getAutoThemeForDay,
+  getFestiveGreeting,
   getQuoteForDay,
 } from './data/content.js';
 import {
@@ -190,6 +193,11 @@ const THEME_ICONS = {
   dove: '<path d="M4 17c4-1 7-4 8-9 2 3 5 4 8 3-2 4-5 7-10 8-2.5.4-4.5 0-6-2zM17 11l3-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
   heart: '<path d="M12 20s-7-4.5-8.5-8.8C2.4 8.2 4.6 5.5 7.5 5.5c1.8 0 3.3 1 4.5 2.4 1.2-1.4 2.7-2.4 4.5-2.4 2.9 0 5.1 2.7 4 5.7C19 15.5 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>',
   candle: '<path d="M12 3c1.5 2 2 3.3 2 4.3a2 2 0 1 1-4 0C10 6.3 10.5 5 12 3zM9 11h6v9H9zM7 20h10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
+  star: '<path d="M12 2.5l2.4 6.2 6.6.6-5 4.3 1.5 6.4L12 16.6 6.5 20 8 13.6 3 9.3l6.6-.6L12 2.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  blossom: '<circle cx="12" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 4.2c1.8 0 2.6 2 1.6 3.7M19.4 9.6c.6 1.7-1 3.1-2.9 2.7M16.6 18.4c-1.5 1-3.3 0-3.5-1.9M7.4 18.4c-1.5-1-1.2-3 .5-3.8M4.6 9.6c.6-1.7 2.7-2 4-.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  sunrise: '<path d="M3 17h18M6.5 17a5.5 5.5 0 0 1 11 0M12 4v4M5.6 7.6l2.4 2.4M18.4 7.6L16 10M3 20.5h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  lily: '<path d="M12 20V7M12 7c-2.5-3-6-2.5-6.5.5-.4 2.5 2 4.5 6.5 5.5M12 7c2.5-3 6-2.5 6.5.5.4 2.5-2 4.5-6.5 5.5M12 4l1.2 3h-2.4L12 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+  chalice: '<path d="M7 4h10v3.5a5 5 0 0 1-10 0V4zM12 12.5V19M8 19.5h8M12 1.5v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
 };
 
 function esc(str) {
@@ -277,6 +285,7 @@ const state = {
   vnToday: { year: 2026, month: 12, day: 15 },
   autoTheme: true,
   pinnedThemeId: null,
+  festiveMotionPaused: false,
   searchQuery: '',
   searchFilter: 'all',
   colorScheme: 'system',    // 'system' | 'light' | 'dark'
@@ -296,6 +305,7 @@ const state = {
 
 const els = {
   stage: document.getElementById('calendarStage'),
+  festiveAtmosphere: document.getElementById('festiveAtmosphere'),
   brandYear: document.querySelector('.brand-year'),
   headerThemeTag: document.getElementById('headerThemeTag'),
   brandHomeBtn: document.getElementById('brandHomeBtn'),
@@ -363,6 +373,9 @@ function loadSavedPreferences() {
 
     const mMode = localStorage.getItem('capuchin-monthly-mode');
     if (mMode === 'grid' || mMode === 'list') state.monthlyMode = mMode;
+
+    state.festiveMotionPaused = localStorage.getItem('capuchin-festive-motion') === 'paused';
+    document.documentElement.dataset.festiveMotion = state.festiveMotionPaused ? 'paused' : 'running';
   } catch {
     // Storage unavailable; keep safe defaults
   }
@@ -397,12 +410,109 @@ function getActiveTheme(dayObj) {
   return getAutoThemeForDay(dayObj);
 }
 
+function applyFestiveMotionPreference(paused) {
+  state.festiveMotionPaused = Boolean(paused);
+  document.documentElement.dataset.festiveMotion = state.festiveMotionPaused ? 'paused' : 'running';
+  try {
+    if (state.festiveMotionPaused) localStorage.setItem('capuchin-festive-motion', 'paused');
+    else localStorage.removeItem('capuchin-festive-motion');
+  } catch {}
+}
+
+let renderedAtmosphereThemeId = null;
+
+function syncFestiveAtmosphere(theme) {
+  const isFestive = Boolean(theme?.festive);
+  document.documentElement.dataset.festive = isFestive ? 'true' : 'false';
+  const container = els.festiveAtmosphere;
+  if (!container) return;
+
+  if (!isFestive) {
+    if (renderedAtmosphereThemeId !== null) {
+      container.innerHTML = '';
+      renderedAtmosphereThemeId = null;
+    }
+    return;
+  }
+
+  if (renderedAtmosphereThemeId === theme.id) return;
+  renderedAtmosphereThemeId = theme.id;
+
+  const PRESETS = {
+    christmas: {
+      cls: 'is-fall',
+      count: 16,
+      glyphs: ['❄', '✦', '•', '✧'],
+      colors: ['light-dark(#c99632, #f5d27a)', 'light-dark(#92a8c8, #e6effc)', 'light-dark(#b84852, #f5b3b8)'],
+      baseDur: 15,
+      baseSize: 13,
+      op: 0.46,
+    },
+    newyear: {
+      cls: 'is-fall',
+      count: 14,
+      glyphs: ['❀', '✿', '✦', '❁'],
+      colors: ['light-dark(#d99416, #f8cf5c)', 'light-dark(#d65766, #f79aa4)', 'light-dark(#c87f24, #f4c16a)'],
+      baseDur: 14,
+      baseSize: 14,
+      op: 0.48,
+    },
+    easter: {
+      cls: 'is-rise',
+      count: 12,
+      glyphs: ['✦', '✧', '•'],
+      colors: ['light-dark(#c98e14, #f8d87a)', 'light-dark(#dfb246, #fff0ba)'],
+      baseDur: 16,
+      baseSize: 12,
+      op: 0.42,
+    },
+    marian: {
+      cls: 'is-twinkle',
+      count: 12,
+      glyphs: ['✦', '✧'],
+      colors: ['light-dark(#2e6bb0, #9bcaff)', 'light-dark(#c5963e, #f2cf7e)'],
+      baseDur: 6,
+      baseSize: 13,
+      op: 0.5,
+    },
+    solemnity: {
+      cls: 'is-rise',
+      count: 10,
+      glyphs: ['✦', '•', '✧'],
+      colors: ['light-dark(#c68d28, #f2c86b)', 'light-dark(#a4333c, #f0959c)'],
+      baseDur: 17,
+      baseSize: 12,
+      op: 0.4,
+    },
+  };
+
+  const preset = PRESETS[theme.id] || PRESETS.solemnity;
+  const parts = [];
+  for (let i = 0; i < preset.count; i += 1) {
+    // Concentrate particles gently along left & right edges so center text stays serene
+    const side = i % 2 === 0 ? 2 + ((i * 7) % 19) : 79 + ((i * 11) % 18);
+    const x = preset.cls === 'is-twinkle' ? 4 + ((i * 19 + 5) % 91) : side;
+    const y = 5 + ((i * 17) % 24);
+    const dur = (preset.baseDur + (i % 5) * 2.4).toFixed(1);
+    const delay = (-((i * 1.9) % preset.baseDur)).toFixed(1);
+    const drift = ((i % 2 === 0 ? 1 : -1) * (14 + (i % 4) * 8));
+    const rot = (i % 2 === 0 ? 1 : -1) * (120 + (i % 4) * 45);
+    const sz = preset.baseSize + (i % 3) * 3;
+    const glyph = preset.glyphs[i % preset.glyphs.length];
+    const color = preset.colors[i % preset.colors.length];
+    const style = `--x:${x}%;--y:${y}%;--dur:${dur}s;--delay:${delay}s;--drift:${drift}px;--rot:${rot}deg;--sz:${sz}px;--p-color:${color};--op:${preset.op}`;
+    parts.push(`<span class="festive-particle ${preset.cls}" style="${style}">${glyph}</span>`);
+  }
+  container.innerHTML = parts.join('');
+}
+
 function applyActiveTheme(dayObj) {
   const theme = getActiveTheme(dayObj);
   document.documentElement.dataset.theme = theme.id;
   els.headerThemeTag.textContent = theme.tag;
   const themeColorMeta = document.querySelector('meta[name="theme-color"]');
   if (themeColorMeta) themeColorMeta.content = theme.swatch;
+  syncFestiveAtmosphere(theme);
   return theme;
 }
 
@@ -778,8 +888,27 @@ function renderDailyView() {
     })
     .join('');
 
+  const festiveGreeting = getFestiveGreeting(d, theme);
+  const festiveRibbonHtml = festiveGreeting
+    ? `
+      <div class="festive-ribbon" role="status">
+        <div class="festive-ribbon-main">
+          <span class="festive-ribbon-icon" aria-hidden="true">${festiveGreeting.icon}</span>
+          <div class="festive-ribbon-text">
+            <span class="festive-ribbon-title">${esc(festiveGreeting.title)}</span>
+            <span class="festive-ribbon-sub">${esc(festiveGreeting.subtitle)}</span>
+          </div>
+        </div>
+        <button type="button" class="festive-motion-btn" id="toggleFestiveMotionBtn">
+          ${state.festiveMotionPaused ? '▶ Bật hiệu ứng' : '⏸ Tạm dừng hiệu ứng'}
+        </button>
+      </div>
+    `
+    : '';
+
   els.stage.innerHTML = `
     <div class="daily-shell">
+      ${festiveRibbonHtml}
       <div class="daily-toolbar">
         <div class="date-nav-group">
           <button type="button" class="btn-nav-day" id="prevDayBtn" ${isFirstDay ? 'disabled' : ''} aria-label="Xem ngày hôm trước">
@@ -817,7 +946,7 @@ function renderDailyView() {
             <div class="theme-hero-top">
               <span class="theme-pill">
                 <svg viewBox="0 0 24 24" aria-hidden="true">${iconSvg}</svg>
-                <span>Chủ đề ngày • ${esc(theme.tag)}</span>
+                <span>${theme.festive ? 'Lễ đặc biệt' : 'Chủ đề ngày'} • ${esc(theme.tag)}</span>
               </span>
               <span class="hero-motto">Pace e Bene</span>
             </div>
@@ -952,6 +1081,12 @@ function renderDailyView() {
   `;
 
   // Bind daily interactions
+  document.getElementById('toggleFestiveMotionBtn')?.addEventListener('click', (e) => {
+    const nextPaused = !state.festiveMotionPaused;
+    applyFestiveMotionPreference(nextPaused);
+    e.currentTarget.textContent = nextPaused ? '▶ Bật hiệu ứng' : '⏸ Tạm dừng hiệu ứng';
+    showToast(nextPaused ? 'Đã tạm dừng hiệu ứng lễ hội' : 'Đã bật lại hiệu ứng lễ hội');
+  });
   document.getElementById('prevDayBtn')?.addEventListener('click', () => stepDay(-1));
   document.getElementById('nextDayBtn')?.addEventListener('click', () => stepDay(1));
   document.getElementById('todayBtn')?.addEventListener('click', jumpToTodayOrSameDay);
@@ -2428,11 +2563,14 @@ function renderThemePicker() {
   const curDay = state.byIso.get(state.selectedIso) || state.days[0];
   const activeTheme = getActiveTheme(curDay);
 
-  els.themePickerGrid.innerHTML = THEMES.map((t) => {
+  const renderCard = (t) => {
     const isActive = activeTheme.id === t.id;
     return `
       <button type="button" class="theme-card-btn ${isActive ? 'is-active' : ''}" data-select-theme="${t.id}" role="radio" aria-checked="${isActive}">
-        <img src="${t.image}" alt="${esc(t.name)}" class="theme-thumb" width="320" height="180" loading="lazy" decoding="async">
+        <div class="theme-thumb-wrap">
+          <img src="${t.image}" alt="${esc(t.name)}" class="theme-thumb" width="320" height="180" loading="lazy" decoding="async">
+          ${t.festive ? '<span class="theme-card-badge">✦ Lễ đặc biệt</span>' : ''}
+        </div>
         <div class="theme-card-meta">
           <div class="theme-card-title">
             <span class="theme-swatch-mini" style="background:${t.swatch}"></span>
@@ -2442,7 +2580,20 @@ function renderThemePicker() {
         </div>
       </button>
     `;
-  }).join('');
+  };
+
+  els.themePickerGrid.innerHTML = `
+    <div class="theme-group-heading">
+      <span>✦ Mùa Lễ &amp; Lễ Đặc Biệt (tự động đúng ngày)</span>
+      <span>${FESTIVE_THEMES.length}</span>
+    </div>
+    ${FESTIVE_THEMES.map(renderCard).join('')}
+    <div class="theme-group-heading">
+      <span>☀️ Chủ đề đổi mỗi ngày</span>
+      <span>${DAILY_THEMES.length}</span>
+    </div>
+    ${DAILY_THEMES.map(renderCard).join('')}
+  `;
 
   els.themePickerGrid.querySelectorAll('[data-select-theme]').forEach((btn) => {
     btn.addEventListener('click', () => {
