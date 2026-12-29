@@ -1,10 +1,18 @@
 {
-  "updatedAt": "2026-12-28T02:50:27.667Z",
-  "vietnamTodayIso": "2026-12-28",
+  "updatedAt": "2026-12-29T01:03:33.872Z",
+  "vietnamTodayIso": "2026-12-29",
   "source": "https://loichuahomnay.vn/",
-  "totalArchived": 17,
+  "totalArchived": 18,
   "hasFull2027Bundles": true,
   "available": [
+    {
+      "dateIso": "2026-12-29",
+      "title": "Lời Chúa Ngày 29/12/2026: Ngày 29 tháng 12: Ngày thứ 5 trong tuần Bát nhật Giáng sinh - Ánh sáng muôn dân (Lc 2,22-35)",
+      "shortTitle": "Ngày 29 tháng 12: Ngày thứ 5 trong tuần Bát nhật Giáng sinh - Ánh sáng muôn dân (Lc 2,22-35)",
+      "sourceUrl": "https://loichuahomnay.vn/loi-chua-ngay-29122026-ngay-29-thang-12-ngay-thu-5-trong-tuan-bat-nhat-giang-sinh-anh-sang-muon-dan-lc-222-35",
+      "leadQuote": "“Chúa là ánh sáng soi đường cho dân ngoại, là vinh quang của Ísraen Dân Ngài”. (Lc 2, 32)",
+      "reflectionCount": 3
+    },
     {
       "dateIso": "2026-12-28",
       "title": "Lời Chúa Ngày 28/12/2026: Ngày 28 tháng 12: Ngày thứ 4 trong tuần Bát nhật Giáng sinh - Kính Các thánh Anh hài (Mt 2,13-18)",
@@ -143,6 +151,122 @@
     }
   ],
   "featured": {
+    "2026-12-29": {
+      "parserVersion": 3,
+      "dateIso": "2026-12-29",
+      "title": "Lời Chúa Ngày 29/12/2026: Ngày 29 tháng 12: Ngày thứ 5 trong tuần Bát nhật Giáng sinh - Ánh sáng muôn dân (Lc 2,22-35)",
+      "shortTitle": "Ngày 29 tháng 12: Ngày thứ 5 trong tuần Bát nhật Giáng sinh - Ánh sáng muôn dân (Lc 2,22-35)",
+      "sourceUrl": "https://loichuahomnay.vn/loi-chua-ngay-29122026-ngay-29-thang-12-ngay-thu-5-trong-tuan-bat-nhat-giang-sinh-anh-sang-muon-dan-lc-222-35",
+      "sourceName": "loichuahomnay.vn",
+      "fetchedAt": "2026-12-29T01:03:33.447Z",
+      "leadQuote": "“Chúa là ánh sáng soi đường cho dân ngoại, là vinh quang của Ísraen Dân Ngài”. (Lc 2, 32)",
+      "readings": [
+        {
+          "heading": "BÀI ĐỌC I: 1 Ga 2, 3-11",
+          "paragraphs": [
+            "“Ai thương yêu anh em mình thì ở trong sự sáng”.",
+            "Trích thư thứ nhất của Thánh Gioan Tông đồ.",
+            "Các con thân mến, chính nơi điều này mà chúng ta biết rõ được là chúng ta biết Chúa Giêsu, nếu chúng ta giữ các giới răn Người. Ai nói mình biết Người, mà không giữ giới răn Người, là kẻ nói dối, và nơi người ấy không có chân lý. Còn ai giữ lời Người, thì quả thật tình yêu của Thiên Chúa đã tuyệt hảo nơi người ấy, và nhờ điều đó mà chúng ta biết được chúng ta ở trong Người. Ai nói mình ở trong Người, thì phải sống như Người đã sống.",
+            "Các con thân mến, đây không phải là một giới răn mới mà cha viết cho các con, nhưng là giới răn cũ các con đã có từ ban đầu. Giới răn cũ đó, là lời các con đã nghe rồi. Nhưng đây cha lại viết cho các con một điều răn mới, là điều chân thật nơi Người và nơi các con, vì tối tăm đang qua đi, và sự sáng đã soi đến rồi.",
+            "Ai nói mình ở trong sự sáng, mà lại ghét anh em mình, thì vẫn còn ở trong tối tăm. Ai thương yêu anh em mình, thì ở trong sự sáng, và nơi người ấy không có cớ vấp phạm. Còn ai ghét anh em mình, thì ở trong tối tăm, đi trong tối tăm và không biết mình đi đâu, vì tối tăm đã làm mù mắt họ.",
+            "Đó là lời Chúa."
+          ]
+        },
+        {
+          "heading": "ĐÁP CA: Tv 95, 1-2a. 2b-3. 5-6",
+          "paragraphs": [
+            "Đáp: Trời xanh hãy vui mừng và địa cầu hãy hân hoan (c. 11a).",
+            "Hãy ca mừng Thiên Chúa bài ca mới. Hãy ca mừng Thiên Chúa, hỡi toàn thể địa cầu. Hãy ca mừng Thiên Chúa, hãy chúc tụng danh Người. - Đáp.",
+            "Ngày ngày hãy loan truyền ơn Người cứu độ. Hãy tường thuật vinh quang Chúa giữa chư dân, và phép lạ Người ở nơi vạn quốc. - Đáp.",
+            "Vì mọi chúa tể của chư dân là hư ảo, nhưng Thiên Chúa đã tác tạo trời xanh. Sáng láng và oai nghiêm toả trước thiên nhan, uy hùng và tráng lệ phủ trên ngai báu. - Đáp."
+          ]
+        }
+      ],
+      "gospel": {
+        "heading": "Tin mừng: Lc 2, 22-35",
+        "paragraphs": [
+          "22 Khi đã đến ngày lễ thanh tẩy của các ngài theo luật Môsê, bà Maria và ông Giuse đem con lên Giêrusalem, để tiến dâng cho Chúa, 23 như đã chép trong Luật Chúa rằng: “Mọi con trai đầu lòng phải được gọi là của thánh, dành cho Chúa”, 24 và cũng để dâng của lễ theo Luật Chúa truyền, là một đôi chim gáy hay một cặp bồ câu non.",
+          "25 Hồi ấy ở Giêrusalem, có một người tên là Simêôn. Ông là người công chính và sùng đạo, ông những mong chờ niềm an ủi của Ísraen, và Thánh Thần hằng ngự trên ông.",
+          "26 Ông đã được Thánh Thần linh báo cho biết là ông sẽ không thấy cái chết trước khi được thấy Đấng Kitô của Đức Chúa.",
+          "27 Được Thần Khí thúc đẩy, ông lên Đền Thờ. Vào lúc cha mẹ Hài Nhi Giêsu đem con tới để chu toàn tập tục Luật đã truyền liên quan đến Người, 28 thì ông ẵm lấy Hài Nhi trên tay, và chúc tụng Thiên Chúa rằng:",
+          "29 “Muôn lạy Chúa, giờ đây theo lời Ngài đã hứa, xin để tôi tớ này được an bình ra đi.",
+          "30 Vì chính mắt con được thấy ơn cứu độ",
+          "31 Chúa đã dành sẵn cho muôn dân:",
+          "32 Đó là ánh sáng soi đường cho dân ngoại, là vinh quang của Ísraen Dân Ngài.”",
+          "33 Cha và mẹ Hài Nhi ngạc nhiên vì những lời ông Simêôn vừa nói về Người. 34 Ông Simiôn chúc phúc cho hai ông bà, và nói với bà Maria, mẹ của Hài Nhi: “Thiên Chúa đã đặt cháu bé này làm duyên cớ cho nhiều người Ísraen ngã xuống hay đứng lên. Cháu còn là dấu hiệu cho người đời chống báng; 35 và như vậy, những ý nghĩ từ thâm tâm nhiều người sẽ lộ ra. Còn chính bà, một lưỡi gươm sẽ đâm thâu tâm hồn bà.”"
+        ]
+      },
+      "reflections": [
+        {
+          "heading": "1. Suy niệm ( TGM Giuse Nguyễn Năng )",
+          "paragraphs": [
+            "Sứ điệp : Cụ già Si-mê-on khao khát được gặp Đấng Cứu Thế. Được ôm Chúa Giêsu vào lòng, cụ cảm thấy mãn nguyện và sẵn sàng ra đi về với Thiên Chúa. Hạnh phúc cao cả nhất của đời người là được gặp Chúa và đón nhận Chúa.",
+            "Cầu nguyện : Lạy Chúa Giêsu, cụ già Si-mê-on đã đi gần trọn một cuộc đời, từng trải qua những vui buồn sướng khổ, từng tận hưởng hân hoan hạnh phúc. Nhưng cuộc sống đời này dù có hấp dẫn đến đâu cũng không làm cho cụ được thỏa mãn. Cụ vẫn cảm thấy thiếu, chỉ biết trông đợi Chúa là niềm an ủi duy nhất của đời cụ. Còn gì sung sướng hơn là được gặp Chúa, còn gì hạnh phúc hơn là được bồng ẵm Chúa trên tay. Bấy nhiêu dù chỉ là một khoảnh khắc ngắn ngủi, cũng đủ làm cho cụ mãn nguyện hơn cả một đời người đã đi qua. Cụ sẵn sàng ra đi trong bình an, không còn điều gì để luyến tiếc.",
+            "Lạy Chúa, con tạ ơn Chúa vì Chúa cho con hạnh phúc hơn cụ Si-mê-on rất nhiều. Hằng ngày Chúa cho con được gặp Chúa trong niềm tin, được ôm Chúa vào lòng qua bí tích Thánh Thể, Chúa đồng hành với con mọi nơi mọi lúc. Xin Chúa giúp con cảm nhận hồng ân cao cả này. Cuộc đời này nhiều cám dỗ mời mọc, lắm thứ lôi cuốn hấp dẫn, nhưng lạy Chúa, đó chỉ là những niềm vui giả tạo, những hạnh phúc chóng qua. Tất cả chỉ để lại trong con một sự chán ngấy và càng khơi sâu niềm khát vọng trong con. Chỉ có Chúa mới là niềm hạnh phúc chân thật và lẽ sống của con. Xin Chúa đừng để con lạc đường.",
+            "Hôm nay con cầu xin cho những người lớn tuổi, xin Chúa cho các cụ được mãn nguyện trong niềm vui gặp Chúa, được sống tuổi già hạnh phúc và về với Chúa trong bình an. Amen.",
+            "Ghi nhớ : “Ánh sáng đã chiếu soi các lương dân”."
+          ]
+        },
+        {
+          "heading": "2. Suy niệm (Lm. Carôlô Hồ Bạc Xái)",
+          "paragraphs": [
+            "Phân tích",
+            "Đoạn Kinh Thánh này gồm 2 phần:",
+            "Phần thứ nhất nói về nghi lễ thanh tẩy và phần thứ hai là lời tiên tri của ông Simêon.",
+            "1. Thánh Giuse, Đức Maria và Chúa Giêsu lên Đền thờ Giêrusalem để chu toàn 2 bổn phận của lề luật: Thanh tẩy cho Đức Maria sau khi sinh con; dâng Chúa Giêsu là con trai đầu lòng cho Thiên Chúa. Câu chuyện cho thấy các Ngài tuân giữ lề luật rất chu đáo; đồng thời những lễ vật các Ngài dâng chứng tỏ các Ngài thuộc gia đình nghèo khó.",
+            "2. Trong dịp này Thánh Gia đã gặp được cụ Simêon. Cụ được Thánh Thần soi sáng cho biết trẻ Giêsu chính là Đấng Messia, cho nên toại nguyện vì gặp được Ngài. Lời tiên tri của Simêon gồm 2 phần:",
+            "a. Phần đầu nói về Chúa Giêsu là Đấng Thiên Sai và là Đấng Cứu Thế. Lời tiên tri của cụ già Simêon khiến Đức Maria và Thánh Giuse ngỡ ngàng và kinh ngạc. Như thế, Mẹ Maria dần dần đi vào toàn thể mầu nhiệm cứu chuôc.",
+            "b. Phần thứ hai cụ già Simêon đặc biệt nói với Mẹ Maria, mẹ của Hài Nhi, vì số phận của mẹ và con liên kết mật thiết đặc biệt. Lời tiên tri cho Mẹ biết trước: Con Mẹ là Đấng Thiên Sai, là Đấng Cứu Thế nhưng không được mọi người tin nhận. Do đó, Hài Nhi là dấu hiệu mâu thuẫn, là đá vấp ngã (Is 8,14). Con Mẹ sẽ phải khổ nhục do sự mâu thuẫn đó.",
+            "Suy gẫm",
+            "1. Tiến dâng Chúa Giêsu cho Chúa Cha",
+            "- Nghi lễ dâng con trai đầu lòng có mục đích nhắc lại rằng, mọi con trai đầu lòng thuộc về Thiên Chúa. Ngôi Hai nhập thể muốn chứng tỏ mình là Con của Chúa Cha.",
+            "Mỗi Kitô hữu được thuộc về Thiên Chúa, trở thành con Thiên Chúa qua Bí tích Rửa tội. Là Kitô hữu, chúng ta phải ý thức được diễm phúc làm con Thiên Chúa để cảm tạ bằng cách thờ phượng Thiên Chúa hết mình, và sống xứng đáng với phẩm giá đó bằng cách thánh hoá bản thân mỗi ngày.",
+            "- Việc dâng Đức Giêsu vào Đền thờ mang ý nghĩa: Đức Giêsu là Đấng Cứu Thế, lần đầu tiên đi vào nhà của Ngài, thế nhưng, không một ai thuộc giới lãnh đạo Giêrusalem, không một ai trong hàng tư tế, luật sĩ ra đón chào. Ngược lại, kẻ chào đón Vua của mình chỉ là ông Simêon, bà Anna, những kẻ thuộc nhóm “những người nghèo của Giavê”. Ngày diễm phúc vĩ đại đến với thành thánh, thì chỉ có hai con người thấp kém, tầm thường, bị quên lãng trước mặt xã hội được ơn nhận biết diễm phúc đó.",
+            "Chỉ những ai có tâm hồn đơn sơ nghèo khó, khiêm nhường và thanh thoát mới dễ đón nhận ơn soi sáng của Chúa để thực thi ý Ngài và nhận ra diễm phúc của mình.",
+            "2. Nhìn vào Đức Mẹ và Thánh Giuse",
+            "Hai ông bà được diễm phúc làm Mẹ Thiên Chúa và làm cha nuôi Đức Giêsu, nhưng không tìm đặc ân riêng cho mình, vẫn khiêm nhường tuân giữ luật: thanh tẩy và dâng Con vào Đền thờ.",
+            "Noi gương hai Đấng, chúng ta không nên tìm đặc ân, miễn chước cho mình những bổn phận đối với xã hội, cộng đoàn, gia đình và tha nhân, nhưng phải khiêm nhường, đơn sơ và tuân giữ mọi lề luật cua.",
+            "3. Nhìn vào ông Simêon",
+            "Sau khi đã nhận ra Hài Nhi Giêsu là Đấng Cứu Thế, ông đã thốt lên bài ca chúc tụng:",
+            "- Tạ ơn Chúa đã cho ông trông thấy và bồng ẵm Đấng Cứu Thế trên tay;",
+            "- Tạ ơn Chúa đã sai Vị Cưú Tinh làm đèn soi cho thiên hạ và làm vinh danh cho nòi giống;",
+            "Sau đó, ông Simêon chúc phúc cho Hài Nhi và báo trước những đau khổ mà Người và Mẹ Người sẽ phải chịu.",
+            "Ông Simêon mới được nhìn thấy và ẵm Chúa vào lòng mà ông đã cảm nghiệm được diễm phúc lớn lao như vậy; huống chi chúng ta được rước Chúa vào lòng khi hiệp lễ thì diễm phúc biết mấy! Nhưng chúng ta có biết cảm tạ Chúa sau khi rước Chúa vào lòng Không ?",
+            "4. Cha Mẹ Hài Nhi ngạc nhiên, không phải vì những lời ông Simêon nói về Con Trẻ, nhưng vì thấy Thiên Chúa cũng cho những người xa lạ biết về Con Trẻ như vậy.",
+            "Khi thấy người khác, kể cả những người xa lạ được những ơn lành, được thành công trong đời sống, trong nghề nghiệp… chúng ta phải có tấm lòng rộng rãi để nhận ra ơn Chúa ban cho họ và hiệp thông với họ để tạ ơn Thiên Chúa.",
+            "5. Việc Đức Mẹ đem Hài Nhi vào đền thờ để làm nghi lễ thanh tẩy nhắc nhở chúng ta rằng, Mẹ là loài thụ tạo tinh ròng nhất trong nhân loại thế mà Mẹ đã vâng lời, tuân theo luật thanh tẩy của Môsê. Đó là mẫu gương cho chúng ta, những con người đầy tội lỗi, chúng chúng ta hãy nhìn nhận thân phận tội lỗi của mình và nài xin Chúa thanh tẩy chúng ta.",
+            "6. Cụ già Simêon đã trông mong cả một đời mới được nhìn thấy Đấng Cứu Thế. Đó cũng là mẫu gương cậy trông và trung tín. Ai trung thành cậy trông như ông Simêon không bao giờ uổng công. Ông Simêon đã ẵm bế Hài Nhi, ẵm bế “Ánh Sáng muôn dân”, ẵm bế “vinh quang Israen”, là nắm chắc ơn cứu rỗi của mình. Ông Simêon biết chắc như thế nên ông thưa: “Lạy Chúa giờ đây xin cho tôi tớ Chúa ra đi bình an.”",
+            "Ước gì vào giây phút cuối đời, mỗi người chúng ta cũng thưa được với Chúa: “Lạy Chúa, xin cho tôi tớ Chúa ra đi bình an” như một bảo chứng của lòng trung thành, trông cậy vào Chúa."
+          ]
+        },
+        {
+          "heading": "3. Suy niệm (Lm. Giuse Đinh Lập Liễm)",
+          "paragraphs": [
+            "Dâng con trong Đền thờ (Lc 2,22-35)",
+            "Đến ngày theo luật định, thánh Giuse và Đức Maria bồng Chúa Hài Nhi đến đền thờ Giêrusalem để dâng cho Đức Chúa Cha. Ở đó có ông Simêon là người công chính. Ông được Chúa Thánh Thần soi sáng nên nhận biết Chúa Giêsu và cất tiếng khen ngợi Chúa, vì Chúa đã thương cho Đấng Cứu Thế đến cứu chuộc dân Người; đồng thời ông cũng cho Đức Maria biết: Mẹ phải chịu nhiều đau khổ vì Chúa Hài Nhi.",
+            "Mẹ Maria và thánh Giuse dâng Chúa Hài nhi trong đền thánh để tuân giữ luật thời đó. Và việc dâng hiến này báo trước Chúa Giêsu tự dâng hiến đời Người chịu chết trên khổ giá để cứu độ loài người.",
+            "Đức Giêsu là “con trai đầu lòng” (x. Lc 2,7), theo luật Maisen: “ Mọi con trai đầu lòng phải được dâng hiến lên Thiên Chúa ”, như chúng ta đọc thấy trong Cựu ước: “Đức Chúa phán với Maisen: “ Hãy thánh hiến cho Ta mọi con so, mọi con đầu lòng trong số con cái Israel, dù là người hay là thú vật: nó thuộc về Ta” (Xh 13,1-2 ). Vì thế, Đức Mẹ và thánh Giuse dâng hiến Hài nhi Giêsu cho Thiên Chúa trong Đền thờ.",
+            "Từ nay cuộc đời Hài nhi hoàn toàn thuộc về Thiên Chúa. Ngài đã được dâng và cũng tự hiến dâng, để Thiên Chúa toàn quyền sử dụng trên Ngài trong sứ mạng nhập thể cứu độ: Dâng trọn vẹn trên đỉnh cao Thập tự.",
+            "Người Kitô hữu được dâng cho Thiên Chúa qua bí tích Rửa tội để trở thành con cái Thiên Chúa. Là Kitô hữu, chúng ta ý thức được diễm phúc làm con Thiên Chúa, để cảm tạ bằng cách thờ phượng Thiên Chúa hết mình, và sống xứng đáng với phẩm giá đó bằng cách thánh hóa bản thân mỗi ngày.",
+            "Chúng ta nhận thấy: hai ông bà đang được diễm phúc làm mẹ Thiên Chúa và làm cha nuôi Đức Giêsu, nhưng không tìm đặc ân riêng cho mình, vẫn khiêm nhường tuân giữ lề luật: thanh tẩy và dâng con vào Đền thờ. Noi gương hai Đấng: người Kitô hữu không nên tìm đặc ân gì, để miễn chước cho mình những bổn phận đối với xã hội, cộng đoàn, gia đình và tha nhân, nhưng phải khiêm nhường đơn sơ và nhiệt tình tuân giữ mọi lề luật chính đáng.",
+            "Đối với các bậc cha mẹ Kitô hữu, con cái là quà tặng của Thiên Chúa. Để bày tỏ lòng trân trọng quà tặng quý báu đó, các bậc cha mẹ tiến dâng con cái của mình cho Thiên Chúa. Tiến dâng bằng cách nuôi dạy con cái theo ý Chúa; giúp con cái đón nhận và nuôi dưỡng đức tin, giúp con cái hướng tình yêu về Thiên Chúa.",
+            "Cụ già Simêon nói với Đức Maria: “ Thiên Chúa đã đặt cháu bé này làm duyên cớ cho nhiều người Israel phải vấp ngã hay được trỗi dậy. Cháu còn là dấu hiệu bị người đời chống báng” (Lc 2,34).",
+            "Cụ Simêon trong tư cách là tiên tri tiên báo rằng: con trẻ sẽ trở nên dấu cho người ta chống đối. Lời tiên tri được ngỏ cho Đức Maria để nói về sứ mạng cứu độ của Hài nhi trong tương lai và sự mật thiết hiệp nhất trong công cuộc cứu độ của người con trong vai trò cộng tác: “ Phần Bà, một lưỡi gươm sẽ đâm thấu tâm hồn bà” (Lc 2,35) . Maria không hiểu lời cụ Simêon mang ý nghĩa gì, nhưng khắc ghi nghiền ngẫm trong lòng và xin Thiên Chúa ban cho được thêm can đảm, Maria cũng chịu đau khổ thương khó như Con Mẹ, nhất là tại Núi Sọ hiến tế con Mẹ trên Thập giá.",
+            "Đức Giêsu cũng đã đến để yêu thương, cứu giúp mọi người. Ngài vốn là Thiên Chúa cao sang nhưng đã trở nên thấp hèn để nâng đỡ con người lên. Nhưng cuối cùng Ngài đã bị con người đóng đinh thập giá, bỏ mặc trong cái chết đau đớn và tủi nhục.",
+            "Xin Mẹ Maria giúp chúng ta theo gương Mẹ tiếp bước theo Chúa trên con đường yêu thương, dẫu có bị người đời chống báng hay từ chối.",
+            "Truyện : Lời cầu xin tốt đẹp",
+            "Có người coi như mình bị thất bại, vì Chúa không nhận lời cầu xin của mình. Có vẻ nản lòng. Nhưng một ngày kia, đang khi cầu nguyện Chúa soi sáng cho người ấy hãy vững tin và đặt tất cả niềm tin phó thác vào Chúa. Họ đã sáng tác được lời cầu nguyện sau đây:",
+            "Lạy Chúa, con cầu xin ơn mạnh mẽ để thành đạt, thì Chúa làm cho con ra yếu ớt để biết vâng lời, khiêm hạ.",
+            "Con cầu xin có sức khỏe để thực hiện những công trình lớn lao, thì Chúa lại bắt con bị tàn tật và chỉ làm được những việc tốt nho nhỏ.",
+            "Con cầu xin được giàu sang để sống một cuộc đời sung sướng, thì Chúa lại bắt con nghèo nàn để học biết thế nào là khôn ngoan.",
+            "Con cầu xin có được uy quyền để mọi người phải kính nể, thì Chúa lại cho con sự thấp hèn để con biết cần đến Chúa.",
+            "Con cầu xin cho có được tất cả để tận hưởng cuộc đời, thì Chúa lại cho con cả một cuộc đời để được hưởng mọi sự.",
+            "Con xin gì cũng chẳng được theo ý con muốn, nhưng những điều con đáng phải mơ ước mà con không hề biết thốt lên lời cầu xin, thì Chúa lại đã ban cho con thật dư đầy từ lâu.",
+            "Lạy Chúa, hoá ra con lại là người có phúc hơn hết trên đời này, bởi con đã nhận được ơn phúc Chúa vô vàn."
+          ]
+        }
+      ]
+    },
     "2026-12-28": {
       "parserVersion": 3,
       "dateIso": "2026-12-28",
@@ -643,104 +767,6 @@
           "paragraphs": [
             "Đời Simeon được mãn nguyện vì được thấy Đức Giêsu. Tôi trông đợi gì ở đời này ? Điều gì sẽ làm tôi mãn nguyện ?",
             "Những người xung quanh tôi coi mục đích cuộc đời, sự mãn nguyện, sự cứu rỗi là gì - qua cách họ sống ? Điều đó ảnh hưởng thế nào đến tôi ?"
-          ]
-        }
-      ]
-    },
-    "2026-12-26": {
-      "parserVersion": 3,
-      "dateIso": "2026-12-26",
-      "title": "Lời Chúa Ngày 26/12/2026: Ngày 26 tháng 12: Ngày thứ 2 trong tuần Bát nhật Giáng sinh: Thánh Stêphanô (Mt 10,17-22)",
-      "shortTitle": "Ngày 26 tháng 12: Ngày thứ 2 trong tuần Bát nhật Giáng sinh: Thánh Stêphanô (Mt 10,17-22)",
-      "sourceUrl": "https://loichuahomnay.vn/loi-chua-ngay-26122026-ngay-26-thang-12-ngay-thu-2-trong-tuan-bat-nhat-giang-sinh-thanh-stephano-mt-1017-22",
-      "sourceName": "loichuahomnay.vn",
-      "fetchedAt": "2026-12-26T02:57:03.737Z",
-      "leadQuote": "“Nhưng kẻ nào bền chí đến cùng, kẻ ấy sẽ được cứu thoát”. (Mt 10,22)",
-      "readings": [
-        {
-          "heading": "BÀI ĐỌC I: Cv 6, 8-10; 7, 54-59",
-          "paragraphs": [
-            "“Kìa tôi xem thấy trời mở ra”.",
-            "Trích sách Tông đồ Công vụ.",
-            "Trong những ngày đó, Têphanô đầy ân sủng và sức mạnh, làm nên những điều kỳ diệu và những phép lạ cả thể trong dân. Bấy giờ, có nhóm người kia thuộc Hội đường, mệnh danh là “của những người Tự do, người Xirênê và Alexandria”, và những người khác từ xứ Cilicia và Á đông, đã nổi dậy. Họ tranh luận với Têphanô, nhưng họ không thể đương đầu với sự khôn ngoan và Thánh Thần vẫn giúp cho ông nói.",
-            "Nghe ông nói, họ phát điên lên trong lòng, và họ nghiến răng phản đối ông. Nhưng Têphanô, đầy Thánh Thần, nhìn lên trời, đã xem thấy vinh quang của Thiên Chúa, và Đức Giêsu đứng bên hữu Thiên Chúa. Ông đã nói rằng: “Kìa, tôi xem thấy trời mở ra, và Con Người đứng bên hữu Thiên Chúa”.",
-            "Bấy giờ họ lớn tiếng kêu la và bịt tai lại, và họ nhất tề xông vào ông. Khi lôi ông ra ngoài thành, họ ném đá ông. Và các nhân chứng để áo của họ dưới chân một người thanh niên tên là Saolê.",
-            "Rồi họ ném đá Têphanô, đang lúc ông cầu nguyện rằng: “Lạy Chúa Giêsu, xin đón nhận tâm hồn con”. Thế rồi ông quỳ gối xuống, lớn tiếng kêu lên rằng: “Lạy Chúa, xin đừng trách cứ họ về tội lỗi này”. Nói xong câu đó, ông đã an giấc trong Chúa.",
-            "Đó là lời Chúa."
-          ]
-        },
-        {
-          "heading": "ĐÁP CA: Tv 30, 3cd-4. 6ab và 8a. 17 và 21ab",
-          "paragraphs": [
-            "Đáp: Lạy Chúa, con phó thác tâm hồn trong tay Chúa (c. 6a).",
-            "1) Xin Chúa trở thành núi đá cho con trú ẩn, thành chiến luỹ kiên cố để cứu độ con. Bởi Chúa là Đá Tảng, là chiến luỹ của con, vì uy danh Ngài, Ngài sẽ dìu dắt và hướng dẫn con. - Đáp.",
-            "2) Con phó thác tâm hồn trong tay Chúa, lạy Chúa. Lạy Thiên Chúa trung thành, xin cứu chữa con. Con sẽ hân hoan mừng rỡ vì đức từ bi của Chúa. - Đáp.",
-            "3) Xin cho tôi tớ Chúa được thấy long nhan dịu hiền, xin cứu sống con theo lượng từ bi của Chúa. Chúa che chở họ dưới bóng long nhan Ngài cho khỏi người ta âm mưu làm hại. - Đáp.",
-            "4) Xin Chúa tỏ mặt nhân lành với tôi tớ Chúa, và lấy lòng thương xót Chúa cứu thoát con. Chúa che chở những ai nấp dưới nhan thánh Chúa khỏi mưu chước của loài người. Chúa giấu họ trong nhà Chúa, khỏi miệng lưỡi gian ngoa. - Đáp."
-          ]
-        }
-      ],
-      "gospel": {
-        "heading": "Tin mừng: Mt 10,17-22",
-        "paragraphs": [
-          "17 “Hãy coi chừng người đời. Họ sẽ nộp anh em cho các hội đồng, và sẽ đánh đập anh em trong các hội đường của họ. 18 Và anh em sẽ bị điệu ra trước mặt vua chúa quan quyền vì Thầy để làm chứng cho họ và các dân ngoại được biết.",
-          "19 Khi người ta nộp anh em, thì anh em đừng lo phải nói làm sao hay phải nói gì, vì trong giờ đó, Thiên Chúa sẽ cho anh em biết phải nói gì: 20 thật vậy, không phải chính anh em nói, mà là Thần Khí của Cha anh em nói trong anh em.",
-          "21 “Anh sẽ nộp em, em sẽ nộp anh cho người ta giết; cha sẽ nộp con, con cái sẽ đứng lên chống lại cha mẹ và làm cho cha mẹ phải chết. 22 Vì danh Thầy, anh em sẽ bị mọi người thù ghét. Nhưng kẻ nào bền chí đến cùng, kẻ ấy sẽ được cứu thoát.”"
-        ]
-      },
-      "reflections": [
-        {
-          "heading": "1. Suy niệm ( TGM Giuse Nguyễn Năng )",
-          "paragraphs": [
-            "Sứ điệp : Chúa Giêsu tiên báo sự bách hại. Tin theo Chúa, chúng ta sẽ bị người đời đối kháng. Nhưng ta không được sợ hãi, vì Chúa Thánh Thần hằng hoạt động trong ta.",
-            "Cầu nguyện : Lạy Chúa Giêsu, ý định của Chúa khi Chúa đến trần gian là để con được trở nên con người sống cho Thiên Chúa, không thuộc về thế gian. Và như thế con sẽ gặp cảnh bị ghét bỏ. Có những lúc vì sống theo Lời Chúa, con bị thế gian cười chê. Con cũng có thể bị mất nhiều quyền lợi chỉ vì con thuộc về Chúa. Ngay trong gia đình có thể con còn bị cả người nhà ghét bỏ nữa.",
-            "Cuộc đời của con theo Chúa là cuộc đời chết cho chính mình. Con sẽ luôn nhìn lên Chúa để sống. Con cũng sẽ luôn nhìn lên thánh giá để noi gương. Thánh Tê-pha-nô hôm nay Giáo hội mừng kính quả là gương chói ngời cho con. Con cũng được diễm phúc như Ngài: con đã là một người thuộc về Chúa. Con đã được diễm phúc mang danh là Kitô. Thánh Tê-pha-nô đã bị chống đối. Ngài đã bị khổ đau. Và Ngài đã thể hiện cuộc sống theo Tin mừng. Xin cho con được sống chết cho Nước Trời như Ngài, bất chấp chống đối hiềm thù.",
-            "Lạy Chúa, xưa Chúa đã tuyên báo cho con biết về sự bách hại vì đạo mà con sẽ nhận lãnh trong suốt cuộc đời theo Chúa. Từ thế gian, từ gia đình, đều có những sự dấy lên ghì con sống khác Chúa. Xin Chúa giúp con luôn. Xin Chúa trợ giúp con liên tục để con được mạnh sức và khôn ngoan sống theo gương Chúa như thánh Tê-pha-nô đã sống. Xin cho con được kiên trì dâng hiến khi gặp những khó khăn vì Tin mừng và sẵn sàng yêu thương tha thứ cho mọi người gây khó dễ cho con. Cả khi họ làm hại con, xin cho con được biết thương yêu và cầu nguyện cho họ nữa. Amen.",
-            "Ghi nhớ : “Không phải chúng con nói, nhưng là Thánh Thần của Chúa Cha”."
-          ]
-        },
-        {
-          "heading": "2. Suy niệm (Lm. Carôlô Hồ Bạc Xái)",
-          "paragraphs": [
-            "Phân tích",
-            "Chúa Giêsu tiên báo những cuộc bách hại đối với các môn đệ Ngài:",
-            "- Bách hại do những nhà cầm quyền thù nghịch với Chúa. Nhưng đó là dịp để ta làm chứng cho Chúa.",
-            "- Bách hại do chính những người thân của mình (cha mẹ, anh em, con cái) vì họ không đồng quan điểm đức tin với mình. Nhưng hãy kiên trì, vì “ai bền chí đến cùng thì sẽ được cứu thoát.”",
-            "Suy gẫm",
-            "1. Hai chữ tử đạo chúng ta quen dùng ngày nay có nguyên ngữ Hy Lạp là Martus nghĩa là làm chứng. Người tử đạo là người làm chứng cho Chúa bằng chính những đau khổ và cái chết của mình. Bởi đó trong đoạn Tin mừng này, khi báo trước những sự bách hại, Chúa Giêsu nói “Chúng con sẽ bị điệu ra trước mặt vua chúa quan quyền vì Thầy, để làm chứng...”",
-            "2. Thánh là ai ? Ngày kia một em bé theo mẹ đi chợ. Từ nhà đến chợ, hai mẹ con đi qua một thánh đường nguy nga. Em bé ngước nhìn thánh đường rồi đưa tay chỉ mẹ và nói: “Mẹ xem kìa, những cửa kính màu bám đầy bụi, trông chả đẹp tí nào.”",
-            "Bà mẹ không nói gì, nhưng lại nắm tay con dẫn vào bên trong thánh đường. Từ bên trong thánh đường nhìn ra, những cửa kính dơ bẩn xấu xí lại trở nên sáng chói và rực rỡ nhiều màu sắc tuyệt đẹp. Em bé ngạc nhiên mở to mắt nhìn. Em thích thú đặc biệt khi ngắm nhìn 4 vị thánh trên cửa kính sau bàn thờ đang rực rỡ chói lòa nhờ ánh mặt trời chiếu thẳng qua.",
-            "Vài ngày sau, trong một lớp giáo lý, tình cờ cô giáo hỏi: “Các em có biết vị thánh là ai không ?” Trước câu hỏi bất ngờ, cả lớp đều thinh lặng, chỉ có em bé được mẹ dẫn vào nhà thờ hôm trước giơ tay xin trả lời. Em nói: “Thưa cô, vị thánh là người được ánh sáng mặt trời chiếu qua.”",
-            "Stêphanô là một vị thánh vì ngài đã phản ánh Chúa Giêsu, nhất là qua cái chết của ngài. Bài đọc I (Cv 6,8-10 7,54-60) tường thuật ngài chết giống Chúa Giêsu: cũng phó linh hồn trong tay Chúa (c.59) và cũng cầu xin ơn tha thứ cho những kẻ hại mình (c.60).",
-            "3. “Vì danh Thầy các con sẽ bị mọi người thù ghét. Nhưng kẻ nào bền đỗ đến cùng thì sẽ được cứu thoát” (Mt 10,22)",
-            "Một người bạn hỏi tôi: “Bạn có thấy anh ấy đã làm điều xấu xa đó không ?” Dù thấy nhưng tôi đã trả lời không, vì anh ấy là con của thầy hiệu phó, và vì tôi không muốn bị liên luỵ. Điều này làm tôi ray rứt. Tôi cảm thấy xấu hổ vì đã nhát đảm không dám nói lên sự thật.",
-            "Thánh Stêphanô đã hy sinh mạng sống để làm chứng cho sự thật. Còn tôi hôm nay chưa phải hy sinh đến mạng sống mà đã chối quanh, thì thử hỏi làm sao dám bênh vực và đấu tranh cho sự thật ?",
-            "Cầu nguyện:",
-            "Lạy Chúa, có những lúc con đã sống hèn yếu như vậy. Xin cho con cảm nghiệm được sự bình an và niềm hạnh phúc của người biết làm chứng cho sự thật."
-          ]
-        },
-        {
-          "heading": "3. Suy niệm (Lm. Giuse Đinh Lập Liễm)",
-          "paragraphs": [
-            "Thánh Têphanô Tử đạo (Mt 10,16-22)",
-            "Theo bài Tin mừng hôm nay, Chúa Giêsu báo trước cho các môn đệ biết: các ông sẽ bị người ta ganh ghét, bách hại. Họ sẽ tố cáo và sẽ nộp các ông cho vua quan. Có khi cả người thân trong gia đình cũng tố cáo giết hại nhau.",
-            "Đó là dịp may để các ông làm chứng cho Chúa. Lúc đó, Chúa Thánh Thần sẽ soi sáng cho các ông ăn nói khôn ngoan. Và ai bền đỗ theo Chúa đến cùng thì được cứu rỗi.",
-            "Thánh Têphanô được phúc chết vì Chúa trước hết. Như thế, Chúa muốn cho chúng ta biết: môn đệ phải gặp khó khăn bách hại mới xứng với Thầy, sống chết như Người...",
-            "Thánh Têphanô là một trong bảy phó tế trong Giáo hội tiên khởi. Nhiệm vụ của Ngài là quản lý tài sản của Giáo hội và thường đi thăm các tín hữu trong các hang toại đạo. Ngài là người tử đạo đầu tiên của Giáo hội Công giáo. Ngài đã đi theo đúng đường lối hy sinh anh dũng của Chúa Giêsu, và do đó, được hưởng ơn cứu chuộc bằng chính máu đào đổ ra để minh chứng cho tình yêu.",
-            "Hôm qua chúng ta mừng kính Sinh nhật của Đấng Cứu Thế sinh ra cho trần gian. Hôm nay chúng ta lại mừng ngày sinh vào Nước trời của thánh Têphanô vị tử đạo tiên khởi của Giáo hội đã sống một đời sống đau khổ khải hoàn, nay về trời.",
-            "Bài Tin mừng hôm nay ghi lại những lời Đức Giêsu loan báo cho các Tông đồ về những sự bách hại trên đường truyền giáo của các ông.Câu mở đầu: “ Này, Thầy sai anh em đi như chiên đi vào giữa bầy sói...” (Mt 10,16), kết thúc những lời Đức Giêsu huấn thị khi sai các Tông đồ đi thực tập truyền giáo, đồng thời cũng là câu cảnh giác các Tông đồ trước những sự nguy hiểm trên bước đường truyền giáo.",
-            "Tuy nhiên, Đức Giêsu cũng yên ủi và khích lệ các ông, vì bị bách hại là số phận thường tình của người môn đệ, vì chỉ có thế, Nước trời mới đến được trần gian này. Nhưng giữa những cuộc bách hại, người môn đệ có được hai lý do để hãnh diện và an ủi mình:",
-            "- Một là mình vì Thầy mà bị bách hại.",
-            "- Hai là bách hại lại là dịp để đưa lời chứng hùng hồn của mình ra trước Hội đồng Do thái, vua chúa quan quyền ngoại giáo về Thầy.",
-            "Cái chết của thánh Têphanô là mở đầu cho cuộc bách hại trong Giáo hội. Chúng ta gọi những người được chết vì Chúa là các “ người tử đạo ”. Hai chữ ‘Tử đạo” chúng ta quen dùng ngày nay có nguyên ngữ Hy lạp là Martus nghĩa là làm chứng. Người tử đạo là người làm chứng cho Chúa bằng chính những đau khổ và cái chết của mình. Bởi đó trong đoạn Tin mừng này, khi báo trước những sự bách hại, Đức Giêsu nói: “ Chúng con sẽ bị điệu ra trước mặt vua chúa quan quyền vì Thầy, để làm chứng...”",
-            "Những cuộc bách hại các Kitô hữu chắc chắn sẽ xảy đến, nhưng đó là dịp tốt để họ làm chứng cho Đức Kitô trước mặt mọi người. Cái chết làm chứng của thánh Têphanô và các thánh Tử đạo làm ứng nghiệm những lời Chúa nói. Cuộc bách hại vì danh Chúa Kitô có thể xảy ra ngay trong gia đình, giữa những người thân thuộc, là thành viên trong gia đình, có khi tôi phải chịu thiệt thòi, bất công, chỉ vì muốn sống theo thánh ý Chúa. Tôi có dám coi đó là cơ hội tốt để làm chứng cho Chúa không?",
-            "Trong cuộc Tử đạo của thánh Têphanô, chúng ta thấy Ngài có một thái độ hết sức đáng khâm phục, đó là biết tha thứ cho kẻ hành hạ mình. Sách Công vụ Tông đồ còn ghi lại: Họ ném đá Têphanô đang lúc ông cầu nguyện rằng: “ Lạy Chúa Giêsu, xin nhận lấy hồn con”. Rồi ông quỳ xuống kêu lớn tiếng: “ Lạy Chúa, xin đừng chấp họ tội này ”. Nói thế rồi, ông an nghỉ (Cv 5,59-60).",
-            "Thánh Têphanô là người chứng thứ nhất tái hiện sự tha thứ mà Chúa Giêsu đã thực hiện trên thánh giá. “ Lấy ân báo oán” là phương châm hành động của thánh Têphanô. Không có cách trả thù nào cao quý hơn bằng yêu thương, tha thứ cho chính kẻ thù. Lấy bạo động để tiêu diệt bạo động, con người chỉ đổ thêm dầu vào ngọn lửa hận thù và kích thích thêm bạo động mà thôi, chỉ có tình thương, chỉ có lòng tha thứ mới có thể tiêu diệt được hận thù. Têphanô đã làm như Chúa Giêsu đã làm: “ Trên Thập giá, Chúa đã tiêu diệt sự hận thù” (Ep 2,16).",
-            "Truyện : Tình yêu thắng hận thù",
-            "Một binh sĩ người Anh đã viết cho một người mẹ Đức như sau: “ Là một quân nhân của một lực lượng được chỉ định tấn công vào một ngôi làng ở Pháp, phận sự trong quân ngũ đã khiến tôi giết chết con bà. Tôi là một tín hữu Kitô giáo, và vì lẽ đó, tôi thành khẩn xin bà hãy tha thứ cho tôi. Tôi hy vọng là một ngày kia, khi chiến tranh chấm dứt, tôi có thể đích thân đến gặp bà”.",
-            "Mấy tháng sau, khi bà mẹ người lính Đức hay tin con bà tử trận, bà mới nhận được bức thư trên đây, và bà đã trả lời như sau cho người lính Anh:",
-            "“ Tận thâm tâm, tôi đã tha thứ cho anh, mặc dù anh đã giết chết người con yêu dấu của tôi. Tôi tha thứ cho anh, bởi vì cũng như anh, tôi là một tín hữu Kitô. Nếu anh và tôi đều sống sót sau cuộc chiến, tôi hy vọng anh có thể sang Đức để thăm tôi, và mặc dù chỉ trong thời gian ngắn ngủi, anh có thể thế chỗ cho con tôi, đứa con mà anh đã giết chết”.",
-            "Điểm đáng chú ý nhất trong hai bức thư trên, là lời tuyên xưng: “ Tôi là một tín hữu Kitô” , và với niềm tin cả anh lính người Anh và bà mẹ người Đức đã để cho Lời Chúa tách họ ra khỏi vòng luẩn quẩn của bạo lực: “ Mắt đền mắt, răng đền răng ”, và đưa họ vào con đường yêu thương."
           ]
         }
       ]
